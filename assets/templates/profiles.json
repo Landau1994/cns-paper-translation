@@ -184,6 +184,65 @@
       "file": "science.tex",
       "preview_pages": 3
     },
+    "science-immunology": {
+      "reference_edition": "Science Immunology, inspected 2026 published Research Article with an editor’s summary leaf and supplementary PDF",
+      "file": "science-immunology.tex",
+      "preview_pages": 4,
+      "paper_pt": [
+        594,
+        756
+      ],
+      "supplement_paper_pt": [
+        612,
+        792
+      ],
+      "source_main_geometry_pt": {
+        "body_left_x": 36,
+        "body_right_x": 558,
+        "right_column_x": 303,
+        "column_width": 255,
+        "header_rule_y": 45.84,
+        "header_rule_width": 0.5,
+        "first_page_rights_x": 491.2
+      },
+      "column_gap_pt": 12,
+      "ink_hex": "#231F20",
+      "accent_hex": "#B5111B",
+      "body_family": "serif, with sans-serif title, abstracts, headings, captions and main back matter",
+      "source_type_pt": {
+        "title": 18,
+        "body": 9.5,
+        "abstract": 9,
+        "caption": 7.5
+      },
+      "body_size_leading_pt": [
+        9.25,
+        12.8
+      ],
+      "title_size_leading_pt": [
+        19,
+        24
+      ],
+      "abstract_size_leading_pt": [
+        9.3,
+        13.3
+      ],
+      "caption_size_leading_pt": [
+        7.7,
+        10.3
+      ],
+      "citations": "Dark italic numbers in parentheses; internal links to original numbering",
+      "observed_design": "Opening with wide title, authors and continuous bold abstract on the left, slim rights note on the right and same-page two-column introduction; red article type and major heads; full-width figures and captions; editor’s summary on a separate publisher page and a single-column Letter-format supplement.",
+      "template_adaptation": "Portable fonts, ordinary title lettering in place of logos, Chinese leading and independent translated page numbers. Four original neutral pages cover the opening, figures and back matter, editor's summary, and supplementary material. Manual page breaks serve the demonstration.",
+      "preview_roles": {
+        "1": "Research opening with affiliation footnote and same-page two-column body",
+        "2": "Full-width native figure and caption, two-column methods and back matter",
+        "3": "Independent editor’s summary, permissions and terms",
+        "4": "Letter supplement cover, methods, external-data legend and final source fields"
+      },
+      "supplement_scope": "Translate materials within the supplied document and identify any separate data or checklists described but not supplied.",
+      "overview_policy": "Keep the nine existing journal panels and provide the four individual demonstration pages."
+    },
     "immunity": {
       "reference_edition": "Immunity (2025), Inflammation in atherosclerosis: Lessons and therapeutic implications, supplied corrected-proof edition",
       "paper_pt": [
@@ -1229,7 +1288,7 @@
         "2": "Resource opening, context-and-significance box and structured summary",
         "3": "Two-column prose, original vector figure with full caption, methods, declarations, English placeholder references and source information"
       },
-      "overview_policy": "Retain all three Med pages separately; do not add a repeated panel to the nine-journal 3x3 overview. Existing nine panel pixels and layout remain unchanged, while footer counts update to twenty journals plus one preprint category and twenty-three templates."
+      "overview_policy": "Retain all three Med pages separately. The nine-journal 3x3 overview footer reports the full catalogue counts."
     },
     "developmental-cell": {
       "reference_edition": "Developmental Cell, inspected 2026 Technology article with a separate graphical-summary sheet, main article, STAR Methods and supplied supplemental information; no paper content retained",
@@ -1306,7 +1365,7 @@
         "2": "Technology opening with continuous full-width SUMMARY and same-page two-column body",
         "3": "Original vector figure, complete caption, resource table, methods, declarations, references and final source information"
       },
-      "overview_policy": "Keep the existing nine-journal 3x3 panels; only update the footer to twenty journals plus one preprint category and twenty-three templates.",
+      "overview_policy": "Keep the existing nine-journal 3x3 panels and count this extension in the overview footer.",
       "scope": "Original neutral text, fictional authors/affiliations and native diagrams; no real article title, authors, DOI, scientific data, figures, email, download metadata or official publisher marks.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     },
@@ -1427,7 +1486,7 @@
         "2": "Two-column body, native figure with complete caption, cream table header/foot and white data area",
         "3": "Discussion/declarations, linked English placeholder references, post-bibliography grey translational perspective and final source information"
       },
-      "overview_policy": "Keep the existing nine-journal 3x3 panels; update footer counts to twenty journals plus one preprint category and twenty-three templates.",
+      "overview_policy": "Keep the existing nine-journal 3x3 panels and count this extension in the overview footer.",
       "scope": "Original neutral demonstration; no real article title, authors, DOI, experimental data, source figures, email, download notice or publisher logo.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     },
@@ -1481,7 +1540,7 @@
         "3": "Supplementary scope and coverage table, linked neutral bibliography, declarations and final source information"
       },
       "metadata_policy": "Keep preprint identity. Verify server, version, explicit release date, DOI or other identifier and license independently; mark absent fields as not stated. PDF creation date is not a publication date. Do not invent journal volume/issue metadata.",
-      "overview_policy": "Keep the nine existing journal panels. Count 20 journals, one separate preprint category and 23 templates.",
+      "overview_policy": "Keep the nine existing journal panels. Count 21 journals, one separate preprint category and 24 templates.",
       "scope": "Original neutral demonstration only; no real title, author, DOI, data, figure, email, download metadata or official logo.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     }

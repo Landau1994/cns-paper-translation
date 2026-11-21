@@ -1,0 +1,143 @@
+% Science Immunology Research Article: neutral example, compile twice with XeLaTeX.
+\PassOptionsToPackage{no-math}{fontspec}
+\documentclass[UTF8,fontset=none,scheme=plain]{ctexart}
+\usepackage[paperwidth=594bp,paperheight=756bp,left=36bp,right=36bp,top=57bp,bottom=52bp,headheight=16bp,headsep=11bp,footskip=28bp]{geometry}
+\input{common.tex}
+\usepackage{multicol}
+\newcommand{\JournalName}{Science Immunology}
+\definecolor{SIred}{HTML}{B5111B}
+\definecolor{SIink}{HTML}{231F20}
+\hypersetup{linkcolor=SIink,pdftitle={Science Immunology 研究论文中性中文样板}}
+\setlength{\columnsep}{12bp}
+\setlength{\multicolsep}{6bp}
+\renewcommand{\normalsize}{\fontsize{9.25bp}{12.8bp}\selectfont}
+\ctexset{section={format=\sffamily\bfseries\color{SIred}\fontsize{10.2bp}{13bp}\selectfont,beforeskip=9bp,afterskip=2bp},subsection={format=\sffamily\bfseries\fontsize{9.5bp}{12bp}\selectfont,beforeskip=7bp,afterskip=1bp}}
+\newcommand{\SIcite}[1]{(\hyperlink{ref:#1}{\textit{#1}})}
+\fancyhead[L]{\sffamily\fontsize{9.5bp}{12bp}\selectfont
+  \addfontfeatures{LetterSpace=12}SCIENCE IMMUNOLOGY\enspace{\color{gray}|}\enspace{\color{SIred}RESEARCH ARTICLE}}
+\renewcommand{\headrulewidth}{.5bp}
+\fancyfoot[L]{\sffamily\fontsize{7.4bp}{9bp}\selectfont Author A \textit{et al.}, \textit{Sci. Immunol.}\quad 非官方中文译稿示例}
+\fancyfoot[R]{\sffamily\bfseries\fontsize{7.4bp}{9bp}\selectfont 中文译页 \thepage}
+\fancypagestyle{SIeditor}{%
+  \fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[R]{\sffamily\fontsize{7.4bp}{9bp}\selectfont 编辑摘要示例\quad 中文译页 \thepage}}
+\newcommand{\SIcaption}[1]{{\sffamily\fontsize{7.7bp}{10.3bp}\selectfont\noindent #1\par}}
+
+\begin{document}\normalsize\color{SIink}
+\noindent\begin{minipage}[t]{.842\linewidth}\vspace{0pt}
+{\sffamily\bfseries\fontsize{9.5bp}{12bp}\selectfont\color{SIred}研究主题占位\par}\vspace{5bp}
+{\sffamily\bfseries\fontsize{19bp}{24bp}\selectfont 从材料记录到分面图的阅读顺序\\正文、图注与原始记录\\研究论文题名示例\par}\vspace{7bp}
+{\sffamily\bfseries\fontsize{10bp}{13bp}\selectfont Author A\textsuperscript{1,†}、Author B\textsuperscript{2,†}、Author C\textsuperscript{1}、Author D\textsuperscript{2}、\par
+Author E\textsuperscript{1}、Author F\textsuperscript{2,*}\par}\vspace{10bp}
+{\sffamily\bfseries\fontsize{9.3bp}{13.3bp}\selectfont
+同一项观察可以出现在摘要、结果正文和图注中。摘要说明观察与问题的关系，结果段落交代比较过程，图注帮助读者定位比较所涉及的分面。示例采用一份虚构的材料清单，展示记录如何对应图面和段落。每份记录保留原有标识，译文沿用原稿的顺序与限定条件。以分面为入口阅读时，图注按分面字母说明对象、分组与取值顺序。正文沿用这些对应关系，解释每项比较与整份材料记录的关系。文末目录列出随文提供的内容以及另行提供的附件，读者可以据此定位材料。独立编辑短评在主文之后排出，来源和适用范围另见文件末尾。整段演示连续摘要在较宽左区的排法。\par}
+\end{minipage}\hfill\begin{minipage}[t]{.13\linewidth}\vspace{0pt}
+{\sffamily\fontsize{7.3bp}{9.6bp}\selectfont 版权与许可说明占位。正式译稿在此保留源文件列明的权利人、许可条件及适用范围。\par}\end{minipage}
+\vspace{12bp}
+\begin{multicols}{2}
+\section*{引言}
+材料整理从给每份记录分配标识开始。两份描述相近的材料可能来自不同的观察单位，记录编号能使后续讨论保留这种差别。读者从正文转到插图时，可以沿用正文出现的标识查找对应的分面\SIcite{1}。\par
+图面附近的说明提供另一种读法。图注先给出整体问题，再分别说明每个分面表示的对象。图面使用缩写时，第一次出现的术语及其对应标签应当可以相互查找。\par
+一份记录可能同时参与多条比较。从记录追溯到比较时，条件和分组与标识同样重要。若一处文字只涉及其中一个分组，读者应能从图注中找到它在该分面所处的位置。\par
+记录在版面上跨页时，可以延续同一个小节。续页开头的代词需与前页末句相接，跨栏图注则独立阅读。这样安排能够保留完整段落内部的论证次序。\par
+作为示例，第一分面采用输入顺序，第二分面采用操作顺序。两者都以同一组标识为起点，图注据此说明读者应先看哪一条记录、再看哪一组对应关系。\par
+\vspace{12bp}\noindent\rule{\columnwidth}{.5bp}\par
+{\sffamily\fontsize{7bp}{9.4bp}\selectfont\noindent\textsuperscript{1}示例单位甲。\ \textsuperscript{2}示例单位乙。\par\noindent *通信作者信息占位。\quad †共同贡献说明占位。\par}
+\columnbreak
+这种对应关系在第三分面汇合。它提供图面和段落的共同索引，以便查到讨论或附件中的相关记录。下文以三个分面分别示范如何安排这些说明。\par
+\section*{结果}
+\subsection*{记录标识连接原始清单与图面}
+在示例中，一张清单给出三个不同的对象，每个对象都有独立的短标记。标记进入图面后仍能返回清单中的同一行，便于核对是否有对象在转录时被意外合并。\par
+图1按材料、处理和输出组织三个分面。由图面回到正文时，分面字母始终保留。原稿在不同位置提供的数量、时间和单位应随对应的句子出现，图注也应保留其自身的比较条件。\par
+\subsection*{跨栏插图与正文的衔接}
+图页使用正文版心的全宽。图注从左边界起排，完结后恢复双栏正文。若图注较长，排版时应让它占用所需高度，避免切断最后一个分面的统计说明\SIcite{2}。\par
+阅读顺序还涉及补充材料。主文中的补图编号与补充文件中的图名应逐项对应，外部表格的文件说明与表格内的数据也应分别记录。这些差异在附页中分别示范。\par
+\end{multicols}
+
+\clearpage
+\begin{center}\begin{minipage}{.91\linewidth}\DemoVector\end{minipage}\end{center}
+\SIcaption{\textbf{图1. 材料记录与分面说明之间的对应关系。} \textbf{(A)} 输入框列出题名、摘要、正文和图表。 \textbf{(B)} 处理框列出文字转换和条件核对。 \textbf{(C)} 输出框列出中文译稿及引文和出处。箭头表示本图的阅读顺序。图面为原创矢量示意。}
+\vspace{8bp}
+\begin{multicols}{2}
+\section*{讨论}
+从任一分面返回原段落时，读者可以先核对标记，再核对比较条件。图中将这一过程简化为三个框，以便展示分面说明和双栏讨论在同一页面上的衔接。正文中涉及其他图的交叉引用应分别保留。\par
+\section*{材料与方法}
+\subsection*{记录的建立与核对}
+按照清单给出的顺序建立记录。依次核对正文中的标记、图注里的标记和图面本身，遇到一处标记对应多项内容时，保留原有层级，并单列需要查证的差异\SIcite{2}。\par
+\subsection*{补充材料}
+附页包含方法说明和补充数据文件的内容描述。源文件如另附编辑摘要，应保留其独立标题与署名。\par
+\columnbreak
+\SampleBibliography
+\vspace{5bp}
+{\sffamily\fontsize{8bp}{10.8bp}\selectfont\noindent
+\textbf{致谢。}此处为致谢文字占位。\space
+\textbf{资助。}项目和资助机构依原文填写。\space
+\textbf{作者贡献。}各项贡献与原文署名对应。\space
+\textbf{利益冲突。}保留作者声明。\space
+\textbf{数据及材料的可用性。}记录由源文件载明的存档位置、访问号及使用条件。\par}
+\vspace{6bp}{\sffamily\fontsize{7.6bp}{10bp}\selectfont\noindent 投稿、接收、发表日期及文章标识符占位。\par}
+\end{multicols}
+
+% A separate publisher leaf may carry an independent editor's summary.
+\clearpage
+\thispagestyle{SIeditor}
+\begingroup\sffamily
+\noindent\hspace*{43.2bp}\begin{minipage}{435.6bp}
+{\rmfamily\fontsize{28bp}{32bp}\selectfont\textcolor{SIred}{Science} Immunology\par}
+\vspace{32bp}
+{\bfseries\fontsize{11bp}{13.8bp}\selectfont 从材料记录到分面图的阅读顺序\par}
+{\fontsize{8.5bp}{11bp}\selectfont Author A、Author B、Author C、Author D、Author E 与 Author F\par}
+\vspace{21bp}
+{\fontsize{8.5bp}{11bp}\selectfont \textit{Sci. Immunol.}\quad 卷期、文章号与 DOI 待核实\par}
+\vspace{22bp}
+\hspace*{14.4bp}\begin{minipage}{400bp}
+\fontsize{8.5bp}{11.2bp}\selectfont
+\textbf{编辑摘要}\par
+本示例展示编辑摘要在出版文件中的独立位置。材料与图面使用同一套标识，以便从任意分面查到对应的正文段落。读者可依照图注中的分面顺序，核对材料、比较条件及输出。附页单列随文项目与另行提供的文件。\hfill ——编辑署名占位\par
+\end{minipage}\par
+\vspace{27bp}
+{\fontsize{8.5bp}{11bp}\selectfont\textbf{查看原文}\quad 出版页面链接占位\par
+\textbf{转载与许可}\quad 权利页面链接占位\par}
+\end{minipage}\par
+\vfill
+\noindent\hspace*{28.8bp}\begin{minipage}{493.2bp}
+\fontsize{7.8bp}{10.4bp}\selectfont
+使用条款链接占位。\par\smallskip
+\noindent\rule{\linewidth}{.5bp}\par
+本页为中性编辑摘要样板。正式译稿按原文件保留出版机构、版权、权限和使用条款。\par
+\end{minipage}
+\endgroup
+
+% The inspected supplement has its own US Letter pages and single-column body.
+% Preserve the distinct page size for the example supplementary leaf.
+\clearpage
+\setlength{\paperwidth}{612bp}\setlength{\paperheight}{792bp}
+\newgeometry{layoutwidth=612bp,layoutheight=792bp,left=72bp,right=72bp,top=74bp,bottom=70bp,footskip=26bp}
+\setlength{\headwidth}{\textwidth}
+\special{papersize=612bp,792bp}
+\fancyhead{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{}\fancyfoot[R]{\sffamily\fontsize{7.5bp}{9bp}\selectfont 补充材料示例\quad 中文译页 \thepage}
+{\centering\fontsize{20bp}{25bp}\selectfont\textcolor{SIred}{Science} Immunology\par\vspace{12bp}
+\fontsize{17bp}{22bp}\selectfont 补充材料\par\vspace{7bp}
+{\bfseries\fontsize{11bp}{15bp}\selectfont 从材料记录到分面图的阅读顺序\par}
+\vspace{7bp}\fontsize{10bp}{13bp}\selectfont Author A \textit{et al.}\par
+\vspace{8bp}通信作者信息占位\par
+\vspace{5bp}\textit{Sci. Immunol.}\quad 卷期、文章号与 DOI 占位\par}
+\vspace{20bp}
+{\fontsize{10.5bp}{16bp}\selectfont
+\noindent\textbf{本文件内含的材料}\par
+\noindent 补充方法和图注、外部数据文件的说明文字均可随附页提供。正式项目按提供的材料填写目录，并核对目录与正文中的编号。\par
+\vspace{9bp}
+\noindent\textbf{另行提供的材料}\par
+\noindent 外部文件的名称和说明可见于下方。实际收到文件时，再纳入内容核对与翻译。\par
+\vspace{9bp}
+\noindent\textbf{补充方法}\par
+\noindent 将同一标记在清单、图面与图注中的位置登记在一起。遇到需要跨页阅读的说明，合并连续句子后再翻译。遇到不同标记时，先核对其指代的对象再决定如何排版。\par
+\vspace{9bp}
+\noindent\textbf{数据文件 S1（单独文件）}\par
+\noindent 记录标识、对应分面与说明字段的清单。此处示范随附文字的位置。\par
+\vspace{10bp}
+\noindent\textbf{原文信息}\par
+\noindent 作者、英文题名、期刊、年份、卷期、文章号、DOI及发表日期均为待填写字段。使用时以所提供的版本为准。\par
+\smallskip\noindent 仅供学术交流、出版物版权归原作者及出版商所有。\par}
+\end{document}
