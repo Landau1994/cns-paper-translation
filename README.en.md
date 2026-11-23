@@ -110,14 +110,14 @@ By default, the skill favors retaining the original scientific figures, translat
 
 ## Deliverable filenames
 
-The default shared stem is `{journal-id}_{source-year}_{short-Chinese-title}_中文译稿`, for example:
+Keep the complete original English title in filenames, including subtitles, capitalization, word order and normal spaces. Do not translate or abbreviate it. Append `_zh` to an accurate descriptive input stem; otherwise use `{journal-id} {source-year} {full-original-English-title}_zh`. For example (fictional title):
 
 ```text
-nature_2026_心肌细胞代谢调控_中文译稿.pdf
-nature_2026_心肌细胞代谢调控_中文译稿_源码.zip
+nature 2026 A unified model of cellular responses_zh.pdf
+nature 2026 A unified model of cellular responses_zh_source.zip
 ```
 
-Revisions append `_v02`, `_v03`, etc. to the shared stem, with the same revision for the PDF and source ZIP. User-specified names take precedence; scoped edits retain the existing stem. Check existing files before exporting and preserve previous deliveries. See the [output naming rules](references/output-naming.md) for missing metadata and collisions. The standard-library-only command `python scripts/output_names.py --journal nature --year 2026 --title "心肌细胞代谢调控" --output-dir delivery` prints a name plan and checks collisions without creating or packaging files.
+The default Chinese-language marker is `_zh`; honor an explicit request for `_cn` or another name. Revisions append `_v02`, `_v03`, etc. after the language marker, with the same revision for the PDF and source ZIP. Scoped edits retain the existing stem. Check existing files before exporting and preserve previous deliveries. See the [output naming rules](references/output-naming.md) for necessary filesystem-character replacements, missing metadata and collisions. The standard-library-only command `python scripts/output_names.py --journal nature --year 2026 --title "A unified model of cellular responses" --output-dir delivery` prints a name plan and checks collisions without creating or packaging files.
 
 ## Extending coverage to new journals
 

@@ -110,14 +110,14 @@ $cns-paper-translation 完整汉化这篇论文，参照原刊版式，去除右
 
 ## 交付文件名
 
-默认使用统一主名 `{期刊标识}_{原文年份}_{中文短题名}_中文译稿`，例如：
+文件名保留完整英文原题，不翻译、不缩写，正常空格与大小写也保留。输入文件名准确时，直接在原主名后加 `_zh`；否则使用 `{期刊标识} {原文年份} {完整英文原题}_zh`。例如（虚构题名）：
 
 ```text
-nature_2026_心肌细胞代谢调控_中文译稿.pdf
-nature_2026_心肌细胞代谢调控_中文译稿_源码.zip
+nature 2026 A unified model of cellular responses_zh.pdf
+nature 2026 A unified model of cellular responses_zh_source.zip
 ```
 
-修订版在主名末尾统一加 `_v02`、`_v03`，PDF 与源码包共用修订号。用户指定名称优先，局部修订沿用已有主名；已有文件先核对，不覆盖旧版。完整规则、缺项和冲突处理见[输出文件命名规范](references/output-naming.md)。可用仅依赖 Python 标准库的 `python scripts/output_names.py --journal nature --year 2026 --title "心肌细胞代谢调控" --output-dir delivery` 生成名称计划；脚本只读检查重名，不打包文件。
+默认中文标记为 `_zh`，用户指定 `_cn` 或其他名称时照办。修订版在语言标记后加 `_v02`、`_v03`，PDF 与源码包共用修订号。局部修订沿用已有主名；已有文件先核对，不覆盖旧版。完整规则、必要的非法字符替换、缺项和冲突处理见[输出文件命名规范](references/output-naming.md)。可用仅依赖 Python 标准库的 `python scripts/output_names.py --journal nature --year 2026 --title "A unified model of cellular responses" --output-dir delivery` 生成名称计划；脚本只读检查重名，不打包文件。
 
 ## 新期刊扩展
 
