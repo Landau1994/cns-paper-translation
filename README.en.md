@@ -110,6 +110,8 @@ By default, the skill favors retaining the original scientific figures, translat
 
 ## Deliverable filenames
 
+Use the default task directory `output/pdf/{journal-id}-{short-topic}-{source-year}-zh/`, for example `nature-hca-2025-zh`. Use lowercase letters, digits and hyphens, and reuse the directory for revisions of the same paper. User-specified directories and existing projects take precedence.
+
 Keep the complete original English title in filenames, including subtitles, capitalization, word order and normal spaces. Do not translate or abbreviate it. Append `_zh` to an accurate descriptive input stem; otherwise use `{journal-id} {source-year} {full-original-English-title}_zh`. For example (fictional title):
 
 ```text
