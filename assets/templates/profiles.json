@@ -1,5 +1,5 @@
 {
-  "scope": "Source-inspired profiles extracted from twenty-three verified journal, guideline and preprint configurations and inspected article editions; not universal publisher standards or pixel-accurate replicas.",
+  "scope": "Source-inspired profiles extracted from twenty-four verified journal, guideline and preprint configurations and inspected article editions; not universal publisher standards or pixel-accurate replicas.",
   "unit": "PDF points (bp in TeX; 1/72 inch)",
   "font_policy": {
     "latin_serif": "TeX Gyre Termes",
@@ -1229,7 +1229,7 @@
         "2": "Resource opening, context-and-significance box and structured summary",
         "3": "Two-column prose, original vector figure with full caption, methods, declarations, English placeholder references and source information"
       },
-      "overview_policy": "Retain all three Med pages separately; do not add a repeated panel to the nine-journal 3x3 overview. Existing nine panel pixels and layout remain unchanged, while footer counts update to twenty journals plus one preprint category and twenty-three templates."
+      "overview_policy": "Retain all three Med pages separately; do not add a repeated panel to the nine-journal 3x3 overview. Existing nine panel pixels and layout remain unchanged, while footer counts update to twenty-one journals plus one preprint category and twenty-four templates."
     },
     "developmental-cell": {
       "reference_edition": "Developmental Cell, inspected 2026 Technology article with a separate graphical-summary sheet, main article, STAR Methods and supplied supplemental information; no paper content retained",
@@ -1306,7 +1306,7 @@
         "2": "Technology opening with continuous full-width SUMMARY and same-page two-column body",
         "3": "Original vector figure, complete caption, resource table, methods, declarations, references and final source information"
       },
-      "overview_policy": "Keep the existing nine-journal 3x3 panels; only update the footer to twenty journals plus one preprint category and twenty-three templates.",
+      "overview_policy": "Keep the existing nine-journal 3x3 panels; only update the footer to twenty-one journals plus one preprint category and twenty-four templates.",
       "scope": "Original neutral text, fictional authors/affiliations and native diagrams; no real article title, authors, DOI, scientific data, figures, email, download metadata or official publisher marks.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     },
@@ -1427,7 +1427,7 @@
         "2": "Two-column body, native figure with complete caption, cream table header/foot and white data area",
         "3": "Discussion/declarations, linked English placeholder references, post-bibliography grey translational perspective and final source information"
       },
-      "overview_policy": "Keep the existing nine-journal 3x3 panels; update footer counts to twenty journals plus one preprint category and twenty-three templates.",
+      "overview_policy": "Keep the existing nine-journal 3x3 panels; update footer counts to twenty-one journals plus one preprint category and twenty-four templates.",
       "scope": "Original neutral demonstration; no real article title, authors, DOI, experimental data, source figures, email, download notice or publisher logo.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     },
@@ -1481,8 +1481,170 @@
         "3": "Supplementary scope and coverage table, linked neutral bibliography, declarations and final source information"
       },
       "metadata_policy": "Keep preprint identity. Verify server, version, explicit release date, DOI or other identifier and license independently; mark absent fields as not stated. PDF creation date is not a publication date. Do not invent journal volume/issue metadata.",
-      "overview_policy": "Keep the nine existing journal panels. Count 20 journals, one separate preprint category and 23 templates.",
+      "overview_policy": "Keep the nine existing journal panels. Count 21 journals, one separate preprint category and 24 templates.",
       "scope": "Original neutral demonstration only; no real title, author, DOI, data, figure, email, download metadata or official logo.",
+      "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
+    },
+    "neuron": {
+      "reference_edition": "Inspected in-press NeuroResource edition supplied for a translation task. The in-press citation year and a later preassigned issue date must be recorded independently; the profile does not establish publication facts.",
+      "file": "neuron.tex",
+      "paper_pt": [
+        602.986,
+        782.986
+      ],
+      "margins_pt": {
+        "opening_left": 53.121,
+        "opening_right": 59.754,
+        "regular_left": 59.754,
+        "regular_right": 53.1,
+        "top": 99,
+        "bottom": 50.186
+      },
+      "column_count": 2,
+      "column_gap_pt": 13.2,
+      "body_size_leading_pt": [
+        9.1,
+        12.6
+      ],
+      "body_family": "sans",
+      "citations": "Blue numeric superscripts with linked bibliography targets, namespace neuron-ref.",
+      "preview_pages": 3,
+      "source_observations": {
+        "units": "PDF point, represented as LaTeX bp; measured from text spans and vector drawing objects.",
+        "colors": {
+          "blue_hex": "#0097D1",
+          "section_red_hex": "#AB4D4C",
+          "article_type_grey_hex": "#B3B3B3",
+          "regular_page_type_grey_nearest_hex": "#B2B3B2",
+          "resource_row_fill_rgb": [
+            0.920058012,
+            0.9229419231,
+            0.9258258939
+          ],
+          "resource_row_fill_nearest_hex": "#EBEBEC"
+        },
+        "source_fonts": {
+          "graphical_title": [
+            "HelveticaNeue-Heavy",
+            18.929
+          ],
+          "graphical_page_article_type": [
+            "HelveticaNeue-Heavy",
+            17.933
+          ],
+          "graphical_information_headers": [
+            "HelveticaNeue-Medium",
+            11.955
+          ],
+          "opening_article_type": [
+            "HelveticaNeue-Heavy",
+            13.948
+          ],
+          "opening_title": [
+            "HelveticaNeue-Bold",
+            19.925
+          ],
+          "opening_authors": [
+            "HelveticaNeue-Medium",
+            8.966
+          ],
+          "opening_affiliations": [
+            "HelveticaNeue-Roman",
+            7.97
+          ],
+          "summary": [
+            "HelveticaNeue-Medium",
+            9.963
+          ],
+          "body": [
+            "HelveticaNeue-Roman",
+            8.468
+          ],
+          "section_headings": [
+            "HelveticaNeue-Heavy",
+            8.468
+          ],
+          "resource_table": [
+            "HelveticaNeue-Roman",
+            7.472
+          ]
+        },
+        "source_leading_pt_approx": {
+          "title": 20.92,
+          "body": 10.94,
+          "resource_rows": 12.2
+        },
+        "graphical_page": {
+          "title_x_pt": 53.121,
+          "title_top_pt": 98.583,
+          "information_column_x_pt": 354.954,
+          "information_headers_top_pt": 152.748,
+          "graphical_frame_bbox_pt": [
+            53.101,
+            171.955,
+            342.894,
+            460.872
+          ],
+          "frame_thickness_pt": 0.997
+        },
+        "opening_page": {
+          "article_type_top_pt": 99.45,
+          "title_top_pt": 114.567,
+          "summary_heading_top_pt": 409.578,
+          "body_intro_heading_top_pt": 592.866,
+          "content_x_range_pt": [
+            53.121,
+            543.263
+          ],
+          "second_column_start_pt_approx": 304.214
+        },
+        "regular_page": {
+          "first_column_start_pt": 59.754,
+          "second_column_start_pt_approx": 310.847,
+          "content_right_pt_approx": 549.938
+        },
+        "proof_banner": {
+          "opening_bbox_pt": [
+            53.101,
+            0.997,
+            543.263,
+            27.099
+          ],
+          "regular_bbox_pt": [
+            59.776,
+            0.997,
+            549.938,
+            27.099
+          ],
+          "border_thickness_pt": 0.498,
+          "source_font_size_pt": 7.472,
+          "appearance": "Two-line neutral proof-citation field at the extreme page top. No such banner on the standalone graphical-abstract page."
+        },
+        "resource_table": {
+          "column_start_x_pt": [
+            59.776,
+            255.953,
+            385.9
+          ],
+          "right_edge_pt": 549.938,
+          "header_and_group_color": "#AB4D4C",
+          "rules": "Fine red rules and alternating light grey rows; three columns, repeated continuation title and column headers."
+        }
+      },
+      "observed_design": "Standalone graphical abstract with Highlights at left and Authors/Correspondence/In brief at right; grey NeuroResource type; black full-width title and full author affiliations; a continuous blue SUMMARY above same-page sans-serif two-column prose; red headings; full-width figure/caption and a breakable STAR Methods resources table.",
+      "template_adaptation": "Three original neutral pages. Chinese title22/27bp, abstract10/14bp, body9.1/12.6bp and caption7.6/9.2bp are deliberate adaptations. Portable TeX Gyre and Noto/Fandol replace commercial Helvetica Neue. Ordinary Neuron text replaces publisher logos and paper-edge brand devices. Keep asymmetric geometry while alternating header/footer positions. A native TikZ diagram and three resource placeholder rows contain no scientific data.",
+      "dependencies": [
+        "common.tex",
+        "sample-body.tex"
+      ],
+      "preview_roles": {
+        "1": "Standalone original graphical abstract, Highlights, Authors, Correspondence and In brief",
+        "2": "NeuroResource opening, full fictional affiliations, continuous blue SUMMARY and same-page two-column body",
+        "3": "Original full-width vector figure and complete caption, breakable STAR resources table, methods/declarations, linked English placeholder bibliography and final source fields"
+      },
+      "metadata_policy": "Keep in-press/citation year, preassigned issue date, visible running-footer date, online publication date and PDF creation date separate. When inconsistent or unverified, state the source fields and uncertainty; do not infer publication from a future issue footer. Demo values are 20XX or pending verification.",
+      "overview_policy": "Keep the existing nine-journal 3x3 panels; the full catalogue is 21 journals, one separate preprint category, 24 templates and 78 demonstration pages.",
+      "scope": "All demonstration prose, title, fictional authors/affiliations, vector diagrams, resource rows and references are original neutral placeholders. No real paper title, authors, DOI, full text, original image, scientific data, email, download metadata or publisher logo.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     }
   },

@@ -1,11 +1,11 @@
 ---
 name: cns-paper-translation
-description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户提供的英文研究论文、综述或指南完整译成中文，参照原刊版式制作可编辑稿与PDF。内置Cell、Nature、Science样板及Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Biotechnology、Nature Methods、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal扩展，另含Circulation及EHJ指南变体与A4单栏预印本；保留科学数据与引文，处理下载来源信息并附文末原文信息。用于全文汉化、期刊样式排版或已有译稿修订；仅摘要解读、文献检索或论文原创写作不需要此技能。
+description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户提供的英文研究论文、综述或指南完整译成中文，参照原刊版式制作可编辑稿与PDF。内置Cell、Nature、Science样板及Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Biotechnology、Nature Methods、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal扩展，另含Circulation及EHJ指南变体与A4单栏预印本；保留科学数据与引文，处理下载来源信息并附文末原文信息。用于全文汉化、期刊样式排版或已有译稿修订；仅摘要解读、文献检索或论文原创写作不需要此技能。
 ---
 
 # CNS 论文汉化
 
-把论文译得完整，也把它排得像论文。以 **Cell / Nature / Science 三套可编译样板**作为入口，提供 Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Biotechnology、Nature Methods、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal 扩展、两种指南变体及A4单栏预印本；其他期刊先从原文提取版式再适配。样板是已完成中文译稿的可复用设计，不是期刊官方模板，也不承诺中文与英文逐页相同。
+把论文译得完整，也把它排得像论文。以 **Cell / Nature / Science 三套可编译样板**作为入口，提供 Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Biotechnology、Nature Methods、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal 扩展、两种指南变体及A4单栏预印本；其他期刊先从原文提取版式再适配。样板是已完成中文译稿的可复用设计，不是期刊官方模板，也不承诺中文与英文逐页相同。
 
 ## 选择入口
 
@@ -27,6 +27,7 @@ description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户�
 | Science | [science.tex](assets/templates/science.tex) | 独立研究摘要页、正文左栏起题名、斜体括号数字引文 |
 | Developmental Cell | [developmental-cell.tex](assets/templates/developmental-cell.tex) | 独立图形摘要／要点／简介、灰色Technology类型、通栏蓝色连续摘要、无衬线双栏与STAR方法资源表 |
 | Med | [med.tex](assets/templates/med.tex) | 独立图形摘要、灰底背景与意义框、红标签蓝字结构化摘要、无衬线双栏及数字上标 |
+| Neuron | [neuron.tex](assets/templates/neuron.tex) | 独立图形摘要／要点／简介、灰色NeuroResource、完整作者单位、连续蓝色SUMMARY同页双栏、在印引用框与STAR资源表 |
 | NEJM | [nejm.tex](assets/templates/nejm.tex) | 红色刊名、米底研究类型与摘要横栏、灰作者、右侧出版信息及米底图注 |
 | The Lancet | [lancet.tex](assets/templates/lancet.tex) | 绿色外侧页签与细线、黑色题名、绿色作者、外侧单位栏、衬线双栏及检索框 |
 | JAMA | [jama.tex](assets/templates/jama.tex) | 深红Research整幅顶栏、亮红标签、米底结构化摘要、侧栏、要点及淡米色表格行带 |
@@ -46,7 +47,9 @@ description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户�
 | A4 单栏预印本 | [preprint.tex](assets/templates/preprint.tex) | 黑白无衬线单栏、全宽题名作者与加粗连续摘要、蓝色数字上标、公式及可续页伪代码 |
 | EHJ／ESC 指南 | [european-heart-journal-guideline.tex](assets/templates/european-heart-journal-guideline.tex) | 黑色粗题名和任务组首页、深红层级、推荐内容/Class/LOE分列 |
 
-总览仅展示9本期刊各一张首页，采用3列×3行：第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。全部20本期刊及1个预印本类别、23套样板和75页单独演示仍完整保留；其余11本期刊、其他首页、图文、长表及框文见各期刊PDF。使用 `scripts/make_overview.py` 从已核验首页重建总览，同步计数与说明。
+总览仅展示9本期刊各一张首页，采用3列×3行：第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。全部21本期刊及1个预印本类别、24套样板和78页单独演示仍完整保留；其余12本期刊、其他首页、图文、长表及框文见各期刊PDF。使用 `scripts/make_overview.py` 从已核验首页重建总览，同步计数与说明。
+
+Neuron新增[3页原创中性演示](assets/previews/neuron.pdf)：独立图形摘要／Highlights及Authors／Correspondence／In brief、灰色NeuroResource研究首页与完整作者单位、连续蓝色SUMMARY同页接无衬线双栏，以及原创矢量图／完整图注／可续页STAR资源表／声明／英文占位书目和最后出处。实测蓝#0097D1、红#AB4D4C、类型灰#B3B3B3。页顶在印引用框全部使用中性占位，明确区分在印引用年与未来预排刊期；不据预排页脚补造正式发表日期。仅增加单独预览，九刊总览格位保持。
 
 指南变体单独预览：[Circulation指南PDF](assets/previews/circulation-guideline.pdf) · [EHJ／ESC指南PDF](assets/previews/european-heart-journal-guideline.pdf)。两者属于文体扩展，不重复计为期刊，也不占总览格位。
 
