@@ -1,0 +1,203 @@
+% Neuron: original neutral adaptation of an inspected in-press NeuroResource.
+% No real article prose, authors, DOI, experimental data or publisher graphics.
+\PassOptionsToPackage{no-math}{fontspec}
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[UTF8,fontset=none,twoside,scheme=plain]{ctexart}
+\usepackage[asymmetric,paperwidth=602.986bp,paperheight=782.986bp,left=53.121bp,right=59.754bp,top=99bp,bottom=50.186bp,headheight=32bp,headsep=15bp,footskip=27.4bp]{geometry}
+\input{common.tex}
+\usepackage{multicol,longtable,booktabs,array}
+\newcommand{\JournalName}{Neuron}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{NeuronBlue}{HTML}{0097D1}
+\definecolor{NeuronRed}{HTML}{AB4D4C}
+\definecolor{NeuronTypeGrey}{HTML}{B3B3B3}
+\definecolor{NeuronTableGrey}{rgb}{0.9200580120,0.9229419231,0.9258258939}
+\setlength{\columnsep}{13.2bp}
+\renewcommand{\normalsize}{\fontsize{9.1bp}{12.6bp}\selectfont}
+\ctexset{
+ section={format=\sffamily\bfseries\color{NeuronRed}\fontsize{9.4bp}{12.6bp}\selectfont,beforeskip=8bp,afterskip=3bp},
+ subsection={format=\sffamily\bfseries\color{NeuronRed}\fontsize{9.1bp}{12.6bp}\selectfont,beforeskip=6bp,afterskip=2bp}}
+\hypersetup{linkcolor=NeuronBlue,urlcolor=NeuronBlue,
+ pdftitle={Neuron风格：原创中性中文排版示例},
+ pdfauthor={原创中性模板；非期刊官方模板},
+ pdfsubject={Neutral source-inspired NeuroResource layout; no source-paper assets}}
+\fancyhead[LO,RE]{\sffamily\color{NeuronBlue}\bfseries\fontsize{23bp}{27bp}\selectfont Neuron}
+\fancyhead[LE,RO]{\sffamily\color{NeuronTypeGrey}\bfseries\fontsize{14bp}{18bp}\selectfont NeuroResource}
+\fancyfoot[LO,RE]{\sffamily\fontsize{6.8bp}{9bp}\selectfont 非官方中性样板\quad 仅供学术交流}
+\fancyfoot[LE,RO]{\sffamily\fontsize{7.5bp}{9bp}\selectfont Neuron\quad 中文演示页\ \thepage}
+\newcommand{\NeuronTitle}{从记录整理到可追溯呈现：\\材料之间的完整对应}
+\newcommand{\NeuronCite}[1]{\textsuperscript{\textcolor{NeuronBlue}{\hyperlink{neuron-ref:#1}{#1}}}}
+\newcommand{\NeuronLabel}[1]{{\color{NeuronBlue}\fontsize{12bp}{16bp}\selectfont #1}\par\vspace{5bp}}
+\newcommand{\NeuronBullet}[1]{\noindent\textcolor{NeuronBlue}{\textbullet}\quad #1\par\vspace{7bp}}
+% A neutral proof-citation banner. The graphical-abstract page has no banner.
+% Keep in-press year and a future/preassigned issue date as separate fields.
+\AddToHook{shipout/background}{%
+ \ifnum\value{page}>1\relax
+ \ifnum\value{page}=2\relax
+  \def\NeuronBannerX{53.121bp}\def\NeuronBannerTextX{59.074bp}%
+ \else
+  \def\NeuronBannerX{59.776bp}\def\NeuronBannerTextX{65.729bp}%
+ \fi
+ \begin{tikzpicture}[remember picture,overlay]
+  \draw[black,line width=.498bp]
+   ([xshift=\NeuronBannerX,yshift=-1.246bp]current page.north west)
+   rectangle ++(490.162bp,-25.604bp);
+  \node[anchor=north west,inner sep=0pt,text width=478bp,
+   font=\sffamily\fontsize{7.2bp}{9bp}\selectfont,align=left]
+   at ([xshift=\NeuronBannerTextX,yshift=-5.7bp]current page.north west)
+   {Citation proof layout example: Author Placeholder et al., Neutral article title, Neuron (20XX).\\
+    在印年份：20XX；预排刊期：待核实。两者分别记录；本例没有对应的真实出版事实。};
+ \end{tikzpicture}
+ \fi}
+\fancypagestyle{neuron-graphical}{%
+ \fancyhead{}
+ \fancyhead[L]{\sffamily\color{NeuronBlue}\bfseries\fontsize{29bp}{32bp}\selectfont Neuron}
+ \fancyhead[R]{\sffamily\color{NeuronTypeGrey}\bfseries\fontsize{17.9bp}{22bp}\selectfont NeuroResource}}
+\fancypagestyle{neuron-opening}{%
+ \fancyhead{}
+ \fancyhead[L]{\sffamily\color{NeuronBlue}\bfseries\fontsize{23bp}{27bp}\selectfont Neuron}}
+\newcommand{\NeuronGraphical}{%
+ \resizebox{\linewidth}{!}{\begin{tikzpicture}[x=1bp,y=1bp,
+  font=\sffamily\fontsize{10bp}{14bp}\selectfont,
+  panel/.style={draw=NeuronBlue!75,fill=NeuronBlue!5,rounded corners=4bp,
+   minimum width=108bp,minimum height=60bp,align=center,line width=.8bp},
+  arr/.style={-{Stealth[length=2.3mm]},line width=.8bp,draw=black!65}]
+  \path[use as bounding box] (0,0) rectangle (270,270);
+  \node[panel] (a) at (64,218) {\textbf{A\quad 正文记录}\\题名、段落与限定};
+  \node[panel] (b) at (206,218) {\textbf{B\quad 图表记录}\\图像、图注与标签};
+  \node[panel] (c) at (64,52) {\textbf{C\quad 方法记录}\\资源、流程与分析};
+  \node[panel] (d) at (206,52) {\textbf{D\quad 出处记录}\\声明、书目与版本};
+  \node[draw=NeuronRed,fill=white,circle,minimum size=58bp,
+   align=center,line width=.9bp] (m) at (135,135) {逐项\\对应核对};
+  \draw[arr] (a.south)--(m.north west);
+  \draw[arr] (b.south)--(m.north east);
+  \draw[arr] (m.south west)--(c.north);
+  \draw[arr] (m.south east)--(d.north);
+  \node[text=black!60,font=\sffamily\fontsize{8bp}{11bp}\selectfont]
+   at (135,3) {原创中性示意；无研究数据};
+ \end{tikzpicture}}}
+\begin{document}\normalsize
+% Page 1: standalone graphical abstract with four independent information blocks.
+\thispagestyle{neuron-graphical}
+{\noindent\bfseries\fontsize{22bp}{27bp}\selectfont\NeuronTitle\par}\vspace{13bp}
+\noindent\begin{minipage}[t]{.59\textwidth}\vspace{0pt}
+\NeuronLabel{Graphical abstract\quad 图形摘要}
+\setlength{\fboxsep}{8bp}\setlength{\fboxrule}{.7bp}
+\noindent\fbox{\begin{minipage}{\dimexpr\linewidth-17.4bp\relax}\NeuronGraphical\end{minipage}}
+\par\vspace{13bp}
+\NeuronLabel{Highlights\quad 研究要点}
+\NeuronBullet{独立记录分别清点，保留正文、图表、方法和出处。}
+\NeuronBullet{对应关系逐项核对，不改变比较方向和证据限定。}
+\NeuronBullet{中文按内容自然重排，图像与完整图注保持对应。}
+\NeuronBullet{本页仅演示材料整理，不提供任何真实研究发现。}
+\end{minipage}\hfill
+\begin{minipage}[t]{.385\textwidth}\vspace{0pt}
+\NeuronLabel{Authors\quad 作者}
+Author Placeholder A,\\
+Author Placeholder B,\\
+Author Placeholder C,\\
+Author Placeholder D\\
+（原创虚构作者占位）\par\vspace{17bp}
+\NeuronLabel{Correspondence\quad 通信信息}
+通信作者字段待按来源填写。\\
+本例不提供真实邮箱或联系方式。\par\vspace{17bp}
+\NeuronLabel{In brief\quad 简介}
+本例演示独立图形摘要页：左侧为原创矢量图及研究要点，右侧为作者、通信信息和简介。四类材料围绕逐项核对建立对应；箭头表示本例的阅读顺序，不代表科学机制、因果关系或数量变化。\par\vspace{15bp}
+{\fontsize{7.6bp}{10bp}\selectfont 图形摘要、要点、简介与正文摘要分别保留。出版字段从目标版本逐项核实。}
+\end{minipage}\par
+\vfill
+{\fontsize{7.6bp}{10bp}\selectfont
+在印年份：20XX（占位）；预排刊期：待核实。页脚预排日期不能自行替代正式发表日期。\par
+仅供学术交流、出版物版权归原作者及出版商所有。}
+\clearpage
+% Page 2: NeuroResource opening; full affiliations and continuous blue summary.
+\thispagestyle{neuron-opening}
+{\noindent\color{NeuronTypeGrey}\bfseries\fontsize{14bp}{18bp}\selectfont NeuroResource\par}\vspace{3bp}
+{\noindent\bfseries\fontsize{22bp}{27bp}\selectfont\NeuronTitle\par}\vspace{10bp}
+{\noindent\bfseries\fontsize{9bp}{12bp}\selectfont
+Author Placeholder A\textsuperscript{1,4,*}, Author Placeholder B\textsuperscript{2,4},
+Author Placeholder C\textsuperscript{1,3}, Author Placeholder D\textsuperscript{3,*}\par}\vspace{4bp}
+{\noindent\fontsize{7.5bp}{10.4bp}\selectfont
+\textsuperscript{1}原创示例学院，材料整理系，示例城市；机构名称、地址与国家均为占位。\par
+\textsuperscript{2}原创示例研究中心，记录核对组，示例城市；机构名称、地址与国家均为占位。\par
+\textsuperscript{3}原创示例大学，版式与呈现单元，示例城市；机构名称、地址与国家均为占位。\par
+\textsuperscript{4}同等贡献说明（原创占位；正式稿按原文核对）。\par
+*通信作者及主要联系人字段待按来源填写；此处没有真实联系方式。\par
+DOI：未分配（本例没有对应出版物）；在印年份20XX，预排刊期待核实。\par}\vspace{17bp}
+{\noindent\color{NeuronRed}\bfseries SUMMARY\quad 摘要\par}\vspace{9bp}
+{\fontsize{10bp}{14bp}\selectfont\color{NeuronBlue}
+本例以原创中性文字展示完整记录的整理与呈现。材料可能分散于正文、图表、方法、声明和书目，整理时首先确认各自边界，再恢复它们之间的阅读顺序与对应关系。图形摘要、研究要点、简介和正文摘要是独立内容，不能仅因表述相近而合并。示意图中的连接只表达本例的核对步骤，不表示真实实验、科学机制、效应方向或定量结果。研究首页采用通栏题名、完整虚构作者单位和连续蓝色摘要，下方同页转为无衬线双栏正文。正式使用时应替换全部占位内容，并逐项保留对象、参数、比较方向和不确定性。中文长度可以改变分页，不能据此省略方法、图注或来源信息。本文不包含真实研究数据或科学结论。\par}
+\vspace{15bp}
+\begin{multicols}{2}
+\section*{引言（原创中性示例）}
+整理材料先要区分独立记录。正文、完整图注、STAR方法、资源表和出版声明各有边界；仅被引用而未提供的附件不能视为已经取得\NeuronCite{1}。
+
+来源版本由题名、作者、单位和明确出版字段共同确定。在印年份、预排刊期与文件生成时间分别记录；尚未核实的字段保持待核实，不推定正式发表日期。
+\section*{结果（版式示例）}
+本段演示红色章节、无衬线双栏和蓝色数字上标引文\NeuronCite{2}。内容核对同时追踪数值、限定、图表编号以及跨页续句，保留记录之间的完整关系。
+
+所有题名、作者、单位、图形和书目均为原创占位。本例使用普通刊名字样，正文与中文字体是有意适配；不代表期刊官方授权的版式规范。
+\end{multicols}
+\vfill
+{\fontsize{7.6bp}{10bp}\selectfont 本页展示连续摘要与同页双栏开篇；图形摘要页的独立内容仍保留。\par
+仅供学术交流、出版物版权归原作者及出版商所有。}
+\clearpage
+% Page 3: original vector art, complete caption and a breakable STAR table.
+\newgeometry{left=59.754bp,right=53.1bp,top=99bp,bottom=50.186bp,headheight=32bp,headsep=15bp,footskip=27.4bp}
+\section*{图文与STAR方法（原创中性示例）}
+\noindent\begin{minipage}{\textwidth}
+\resizebox{\textwidth}{!}{\begin{tikzpicture}[
+ font=\sffamily\fontsize{11bp}{15bp}\selectfont,
+ box/.style={draw=NeuronBlue!75,fill=NeuronBlue!5,rounded corners=2bp,
+  minimum width=125bp,minimum height=43bp,align=center},
+ arr/.style={-{Stealth[length=2.5mm]},line width=.8bp}]
+ \node[box] (a) {\textbf{A\quad 来源清单}\\确认独立记录};
+ \node[box,right=28bp of a] (b) {\textbf{B\quad 对应核对}\\保留数值与限定};
+ \node[box,right=28bp of b] (c) {\textbf{C\quad 完整呈现}\\正文、资源与出处};
+ \draw[arr] (a)--(b);\draw[arr] (b)--(c);
+\end{tikzpicture}}\par\vspace{5bp}
+{\fontsize{7.6bp}{9.2bp}\selectfont
+\textcolor{NeuronRed}{\bfseries 图1。记录对应流程（原创中性示意）。}
+\textbf{A}，来源清单覆盖正文、图表、方法与声明；
+\textbf{B}，逐项检查记录、数值及其限定条件；
+\textbf{C}，呈现译文、资源、英文书目与最后出处。
+箭头只表示本例的阅读顺序，不表示科学机制、因果、效应或数量关系。
+无真实数据、样本量、统计检验、误差线或比例尺。实际图注须保留全部面板、定义、单位及署名。\par}
+\end{minipage}\vspace{5bp}
+\section*{STAR$\star$METHODS\quad 关键资源表（原创占位）}
+{\fontsize{7.6bp}{9.7bp}\selectfont\setlength{\tabcolsep}{4bp}
+\setlength{\LTpre}{3bp}\setlength{\LTpost}{3bp}
+\arrayrulecolor{NeuronRed}
+\begin{longtable}{@{}p{.38\textwidth}p{.26\textwidth}p{\dimexpr.36\textwidth-16bp\relax}@{}}
+\toprule
+\textcolor{NeuronRed}{试剂或资源} & \textcolor{NeuronRed}{来源} & \textcolor{NeuronRed}{标识符}\\
+\midrule\endfirsthead
+\toprule
+\multicolumn{3}{@{}l}{\textcolor{NeuronRed}{\bfseries 关键资源表（续）}}\\
+\textcolor{NeuronRed}{试剂或资源} & \textcolor{NeuronRed}{来源} & \textcolor{NeuronRed}{标识符}\\
+\midrule\endhead
+\midrule\multicolumn{3}{r@{}}{续下页（如需）}\\\endfoot
+\bottomrule\endlastfoot
+\multicolumn{3}{@{}l}{\textcolor{NeuronRed}{原创中性资源类别}}\\
+\midrule
+\rowcolor{NeuronTableGrey} 材料记录（原创占位） & 来源字段待填 & 货号／RRID待填\\
+分析工具（原创占位） & 软件来源待填 & 版本／标识符待填\\
+\rowcolor{NeuronTableGrey} 数据记录（原创占位） & 存储位置待填 & 数据集编号待填\\
+\end{longtable}
+\arrayrulecolor{black}}
+\begin{multicols}{2}
+\subsection*{方法与统计（结构示例）}
+实验模型、研究参与者详情、方法细节以及定量和统计分析分别保留。资源表逐行核对来源、货号和标识符；本表采用可续页结构并重复列头，三行均为原创占位。
+\subsection*{声明与补充内容}
+作者贡献、资助、利益冲突、数据与代码可用性、许可及补充材料各自核对。本例没有真实研究资助或研究数据。原刊主文页码、电子方法页码和PDF物理页分别记录。
+\section*{参考文献（原创占位）}
+{\fontsize{7.6bp}{9.8bp}\selectfont\interlinepenalty=10000
+\noindent\hypertarget{neuron-ref:1}{1.} Author Placeholder A. Complete record inventory. Original neutral reference example; no publication or DOI assigned.\par\smallskip
+\noindent\hypertarget{neuron-ref:2}{2.} Author Placeholder B. Source and layout correspondence. Original neutral reference example; no publication or DOI assigned.\par}
+\section*{原文信息（占位字段）}
+作者、英文原题、期刊、年份、卷期、页码或文章号、DOI及明确日期均待按目标来源填写。这里没有对应的真实论文。
+
+在印年份：20XX；预排刊期：待核实。两者不是同一出版字段，预排页脚不单独证明正式发表日期。\par
+仅供学术交流、出版物版权归原作者及出版商所有。
+\end{multicols}
+\end{document}
