@@ -108,6 +108,17 @@ In this translated paper, remove only the in-press citation box at the top. Pres
 
 By default, the skill favors retaining the original scientific figures, translating their captions, and providing Chinese equivalents for text within the figures. Ask explicitly if you want the English text replaced inside the figures. Supplementary material that has not been supplied will not be treated as translated.
 
+## Deliverable filenames
+
+The default shared stem is `{journal-id}_{source-year}_{short-Chinese-title}_中文译稿`, for example:
+
+```text
+nature_2026_心肌细胞代谢调控_中文译稿.pdf
+nature_2026_心肌细胞代谢调控_中文译稿_源码.zip
+```
+
+Revisions append `_v02`, `_v03`, etc. to the shared stem, with the same revision for the PDF and source ZIP. User-specified names take precedence; scoped edits retain the existing stem. Check existing files before exporting and preserve previous deliveries. See the [output naming rules](references/output-naming.md) for missing metadata and collisions. The standard-library-only command `python scripts/output_names.py --journal nature --year 2026 --title "心肌细胞代谢调控" --output-dir delivery` prints a name plan and checks collisions without creating or packaging files.
+
 ## Extending coverage to new journals
 
 After completing and checking a translation for a new journal or a substantially different layout, extract a reusable neutral template and update its profile, previews, and Chinese and English documentation. Then synchronize the maintained skill source, local installation, and any existing distribution package, inspecting and preserving local changes first.
@@ -124,6 +135,7 @@ When the conversation or local project instructions already authorize a specific
 | [assets/templates/](assets/templates/) | Twenty-three XeLaTeX templates and shared files |
 | [assets/previews/](assets/previews/) | Sample PDFs, page PNGs, and template overview |
 | [scripts/audit_pdf.py](scripts/audit_pdf.py) | Read-only checks for specified download text, internal PDF links, and compilation logs |
+| [scripts/output_names.py](scripts/output_names.py) | Plan consistent translation PDF/source-ZIP names and check collisions without changing files |
 | [scripts/make_overview.py](scripts/make_overview.py) | Rebuild the three-column, three-row overview for nine selected journals; individual previews for all twenty journals remain available |
 
 Compiling the templates requires **XeLaTeX** and common TeX packages, including ctex and TikZ. The templates use Noto CJK when available and fall back to TeX Live's Fandol. Render and check the output again when moving to another machine. Copy the entire template directory before making changes; see the [template compilation instructions](assets/templates/README.md).

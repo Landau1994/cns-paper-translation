@@ -108,6 +108,17 @@ $cns-paper-translation 完整汉化这篇论文，参照原刊版式，去除右
 
 默认优先保留科学原图，翻译图注并附图内文字的中文释义。若希望直接替换图内英文，请明确说明。未提供的补充材料不会被当作已翻译内容。
 
+## 交付文件名
+
+默认使用统一主名 `{期刊标识}_{原文年份}_{中文短题名}_中文译稿`，例如：
+
+```text
+nature_2026_心肌细胞代谢调控_中文译稿.pdf
+nature_2026_心肌细胞代谢调控_中文译稿_源码.zip
+```
+
+修订版在主名末尾统一加 `_v02`、`_v03`，PDF 与源码包共用修订号。用户指定名称优先，局部修订沿用已有主名；已有文件先核对，不覆盖旧版。完整规则、缺项和冲突处理见[输出文件命名规范](references/output-naming.md)。可用仅依赖 Python 标准库的 `python scripts/output_names.py --journal nature --year 2026 --title "心肌细胞代谢调控" --output-dir delivery` 生成名称计划；脚本只读检查重名，不打包文件。
+
 ## 新期刊扩展
 
 新期刊或明显不同的版式完成汉化并通过核对后，将可复用结构整理为中性模板，更新配置、预览和中英文说明，再同步项目技能源、本地安装及已有分享包。已有修改先检查并合并。
@@ -124,6 +135,7 @@ $cns-paper-translation 完整汉化这篇论文，参照原刊版式，去除右
 | [assets/templates/](assets/templates/) | 二十三套 XeLaTeX 样板及共享文件 |
 | [assets/previews/](assets/previews/) | 演示 PDF、页面 PNG 与样板总览 |
 | [scripts/audit_pdf.py](scripts/audit_pdf.py) | 只读检查 PDF 下载词条、内部链接和编译日志 |
+| [scripts/output_names.py](scripts/output_names.py) | 生成统一的译稿 PDF／源码包名称并只读检查重名 |
 | [scripts/make_overview.py](scripts/make_overview.py) | 重建九本期刊的3列×3行首页总览；全部20刊的个体预览仍保留 |
 
 编译样板需要 **XeLaTeX** 及 ctex、TikZ 等常见 TeX 包。字体优先使用 Noto CJK，缺少时回退至 TeX Live 的 Fandol；换机后需重新渲染核对。请复制整个模板目录后再修改，具体见 [模板编译说明](assets/templates/README.md)。
