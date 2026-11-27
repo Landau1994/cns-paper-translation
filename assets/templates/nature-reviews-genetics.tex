@@ -1,0 +1,224 @@
+% Nature Reviews Genetics: original neutral Review article demonstration.
+% Contains no published article text, data, author list, DOI, or source figures.
+\PassOptionsToPackage{no-math}{fontspec}
+\PassOptionsToPackage{table}{xcolor}
+\documentclass[UTF8,fontset=none,scheme=plain]{ctexart}
+\usepackage[paperwidth=595.276bp,paperheight=790.866bp,left=39.685bp,right=34.016bp,top=114bp,bottom=43bp,headheight=20bp,headsep=42bp,footskip=24bp]{geometry}
+\input{common.tex}
+\usepackage{multicol,longtable,array,booktabs}
+\newcommand{\JournalName}{Nature Reviews Genetics}
+\definecolor{NRGRed}{rgb}{.930998683,.104997329,.205996796}
+\definecolor{NRGBlue}{HTML}{0068A5}
+\definecolor{NRGBox}{rgb}{.880994916,.893995583,.922987700}
+\definecolor{NRGTableHead}{rgb}{.777996480,.798992932,.851987481}
+\definecolor{NRGPale}{rgb}{.951995134,.957991898,.968993664}
+\hypersetup{linkcolor=NRGBlue,urlcolor=NRGBlue,pdftitle={Nature Reviews Genetics 风格中文中性样板},pdfauthor={原创中性示例}}
+\setlength{\columnsep}{12bp}
+\setlength{\multicolsep}{5bp}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{1.5bp}
+\renewcommand{\normalsize}{\fontsize{9.05bp}{12.1bp}\selectfont}
+\ctexset{section={format=\sffamily\bfseries\fontsize{11bp}{13.5bp}\selectfont,beforeskip=7bp,afterskip=3bp},subsection={format=\sffamily\bfseries\fontsize{9.7bp}{12.1bp}\selectfont,beforeskip=5bp,afterskip=2bp}}
+\newcommand{\NRGCite}[1]{\textsuperscript{\hyperlink{ref:#1}{#1}}}
+\newenvironment{NRGColumns}{\begin{multicols}{2}\normalsize}{\end{multicols}}
+\newcommand{\NRGRuleAt}[2]{%
+  \draw[#1] ([xshift=39.685bp,yshift=-#2bp]current page.north west)
+  -- ([xshift=561.26bp,yshift=-#2bp]current page.north west);}
+\AddToHook{shipout/foreground}{\begin{tikzpicture}[remember picture,overlay]
+\ifnum\value{page}=1
+  \NRGRuleAt{NRGRed,line width=3.5bp}{36.460815}
+  \node[anchor=base west,inner sep=0,font=\sffamily\fontsize{13.5bp}{17bp}\selectfont]
+    at ([xshift=39.685bp,yshift=-51bp]current page.north west){nature reviews genetics};
+  \node[anchor=base east,inner sep=0,text=NRGBlue,font=\sffamily\fontsize{7.4bp}{9bp}\selectfont]
+    at ([xshift=561.26bp,yshift=-49bp]current page.north west){DOI 按目标原稿填写};
+  \node[anchor=base west,inner sep=0,font=\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont]
+    at ([xshift=39.685bp,yshift=-102.71bp]current page.north west){Review article};
+  \NRGRuleAt{black,line width=.35bp}{109.0905}
+\else
+  \NRGRuleAt{NRGRed,line width=3.5bp}{35.784912}
+  \node[anchor=base west,inner sep=0,font=\sffamily\bfseries\fontsize{16bp}{19bp}\selectfont]
+    at ([xshift=39.685bp,yshift=-54bp]current page.north west){Review article};
+  \NRGRuleAt{black,line width=.35bp}{109.1748}
+\fi
+\NRGRuleAt{black,line width=.35bp}{754.4}
+\node[anchor=base west,inner sep=0,font=\sffamily\fontsize{7.4bp}{9bp}\selectfont]
+  at ([xshift=39.685bp,yshift=-769bp]current page.north west){\textcolor{NRGBlue}{\JournalName}\enspace|\enspace 出版信息按来源填写};
+\node[anchor=base east,inner sep=0,font=\sffamily\fontsize{7bp}{9bp}\selectfont]
+  at ([xshift=561.26bp,yshift=-769bp]current page.north west){非官方中性样板\quad 中文译页\ \thepage};
+\end{tikzpicture}}
+\newcommand{\NRGContentsEntry}[2]{%
+  \hyperlink{#1}{#2}\par\vspace{4bp}\hrule height .35bp\vspace{4bp}}
+\newcommand{\NRGTableHeadRows}{%
+  \rowcolor{NRGTableHead}
+  \textbf{材料类别} & \textbf{位置}
+  & \multicolumn{2}{l}{\cellcolor{NRGTableHead}\textbf{核对项目}} & \textbf{记录方式}\\[-1bp]
+  \arrayrulecolor{black}\cline{3-4}
+  \rowcolor{NRGTableHead}
+  & & \textbf{对应范围} & \textbf{需要核对的内容} & \\
+  \hline}
+\newcommand{\NRGTableRow}[5]{%
+  #1 & #2 & #3 & #4 & #5 \\ \hline}
+
+\begin{document}\normalsize
+% The Chinese title uses regular-weight serif to follow the observed light type.
+{\noindent\mdseries\fontsize{32bp}{40bp}\selectfont 科学证据的组织、比较与解释\par}
+\vspace{23bp}
+{\noindent\sffamily\bfseries\fontsize{9bp}{11.5bp}\selectfont
+  示例作者甲\textsuperscript{1,2}、示例作者乙\textsuperscript{2}和示例作者丙\textsuperscript{3,*}\par}
+\vspace{4bp}\hrule height .35bp\vspace{4bp}
+\noindent\begin{minipage}[t][544bp][t]{388bp}\vspace{0pt}
+{\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont 摘要\par}\vspace{17bp}
+\hrule height .35bp\vspace{5bp}
+{\fontsize{11.5bp}{16bp}\selectfont\setlength{\parindent}{0pt}%
+归纳科学证据时，需要同时说明观察对象、讨论范围和明确的比较条件。同一术语可能用于指代不同层次的过程，而不同方法所得的结果也可能依赖不同的背景条件。将观察结果放在各自的条件下阅读，可以辨别表面一致的研究是否支持同一个论点，也可以辨别表面不一致的研究是否真的相互冲突。研究时段和材料范围常常影响这种比较。合理的解释需要指出哪些发现已经反复观察到，哪些发现仍待验证。当多篇报告共用一项来源时，相似的记录可能反映同一批材料被反复分析。若材料来自独立的观察，还需确认各项研究采用的定义是否一致。对于尚有多种解释的问题，可以将各解释及其支持依据并列，并指出评估这些解释还需要哪些信息。综述可以在段落层面交代证据之间的联系，并通过图表呈现需要反复查阅的定义和比较项目。连续阅读正文与图表，有助于还原论证从观察推进到解释的过程。本文以原创中性示例演示这一组织方式。图、表、署名和书目均为示例，供检查版面与内容层级。\par}
+\vfill
+\hrule height .35bp\vspace{4bp}
+{\noindent\sffamily\fontsize{7.2bp}{9.4bp}\selectfont
+\textsuperscript{1}示例单位甲，城市甲。%
+\textsuperscript{2}示例单位乙，城市乙。%
+\textsuperscript{3}示例单位丙，城市丙。\\
+*通信作者信息按原文填写。\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{.35bp}\vspace{0pt}\rule{.35bp}{544bp}\end{minipage}\hfill
+\begin{minipage}[t]{122bp}\vspace{0pt}
+\noindent\sffamily\fontsize{8.6bp}{11.5bp}\selectfont\setlength{\parindent}{0pt}
+{\bfseries\fontsize{10bp}{12bp}\selectfont 章节目录\par}\vspace{17bp}
+\hrule height .35bp\vspace{5bp}
+\NRGContentsEntry{nrg:intro}{引言}
+\NRGContentsEntry{nrg:evidence}{建立证据之间的联系}
+\NRGContentsEntry{nrg:table}{证据材料核对表}
+\NRGContentsEntry{nrg:statements}{声明与参考文献}
+\end{minipage}\par
+
+\clearpage
+\begin{NRGColumns}
+\hypertarget{nrg:intro}{}
+\section*{引言}
+综述通常从一个问题出发，梳理围绕该问题形成的多种解释。每项材料所支持的主张，取决于材料的取得方式、观察条件和可回答的问题。即使两个研究使用同一个术语，也需要先辨明所观察的对象是否一致，再看它们的结论是否具有可比性\NRGCite{1}。
+
+\hypertarget{nrg:evidence}{}
+\section*{建立证据之间的联系}
+将观察、比较与解释连成一段论证时，读者应能追溯每一步所据的材料。图1展示各步之间的一种阅读顺序。若同一观察能够支持多种解释，可在提出这些解释时分别说明适用条件，再讨论哪些补充证据有助于区分它们。
+
+\subsection*{记录比较的适用条件}
+一条简短的比较陈述可以包含多个限定。对象、观察时间和分组依据通常处在不同位置，翻译时应使各限定紧随其所修饰的成分。需要查阅原文的术语和图表编号可以随正文保留\NRGCite{2}。
+\end{NRGColumns}
+
+\vspace{6bp}
+\noindent\begin{minipage}[t]{345bp}\vspace{0pt}\centering
+\begin{tikzpicture}[font=\sffamily\fontsize{8.5bp}{11bp}\selectfont,
+  node distance=13bp,record/.style={draw=NRGBlue!65,fill=NRGPale,rounded corners=1.5bp,
+  minimum width=92bp,minimum height=48bp,align=center},
+  flow/.style={-{Stealth[length=2mm]},draw=NRGBlue,line width=.65bp}]
+\node[record] (input) {\textbf{A}\quad 观察\\明确对象和条件};
+\node[record,right=of input] (compare) {\textbf{B}\quad 比较\\核对对应范围};
+\node[record,right=of compare] (explain) {\textbf{C}\quad 解释\\保留证据限度};
+\draw[flow] (input)--(compare);
+\draw[flow] (compare)--(explain);
+\node[below=16bp of compare,align=center] (sources) {可追溯的材料记录};
+\draw[NRGBlue!70,line width=.45bp] (input.south) |- (sources.west);
+\draw[NRGBlue!70,line width=.45bp] (explain.south) |- (sources.east);
+\end{tikzpicture}\par
+\end{minipage}\hfill
+\begin{minipage}[t]{164bp}\vspace{0pt}
+{\noindent\fontsize{7.6bp}{9.2bp}\selectfont\raggedright
+\textbf{图1｜观察、比较与解释。} \textbf{A}，先明确待说明的对象和条件。%
+\textbf{B}，核对若干材料能否用于同一比较。%
+\textbf{C}，依据比较结果提出解释并保留适用限制。%
+下方连线表示两端的记录均可回溯。箭头表示阅读顺序。\par}
+\end{minipage}\par
+\vspace{6bp}\hrule height .35bp
+
+\begin{NRGColumns}
+\subsection*{图注与论证的对应}
+图注应交代读图所需的分面、标签和连线方向。遇到信息密集的图，图注可以先说明各面板之间的关系，再逐个呈现面板所指的材料。表中的简短说明也可以沿用这一做法，使对应关系能在表内直接读出。
+
+\subsection*{记录重复观察}
+不同研究报告相近的观察时，首先查明它们的取样和记录是否独立。有些结果来自同一批资料的再次分析，有些结果来自另一次收集。辨明这类差异有助于准确描述证据的来源和重复程度。
+\end{NRGColumns}
+
+\vspace{6bp}
+{\setlength{\fboxsep}{7bp}%
+\noindent\colorbox{NRGBox}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\sffamily\fontsize{8.2bp}{11.2bp}\selectfont
+\noindent{\bfseries\fontsize{11bp}{13.5bp}\selectfont 框1｜阅读单项证据时需要确认的问题\par}
+\vspace{4bp}\hrule height .35bp
+\begin{multicols}{2}
+\textbf{观察对象。}辨明材料所描述的对象和条件。若比较只涉及其中一部分，说明这一范围，以便读者将结果对应到适当的对象。\par
+\textbf{比较条件。}查对分组、时间和判定条件。与另一项材料合并比较前，应先明确双方采用的定义和计量方式。\par
+\textbf{证据的来源。}交代结果来自直接观察、既有记录、模型推断还是综述判断。遇到相近表述时，可将各自的依据同时保留。\par
+\textbf{解释的范围。}描述一项结果时，保留原文对适用条件和证据强度的限定。需要补足的记录可在表中说明，供后续查阅。\par
+\end{multicols}
+\end{minipage}}\par}
+\vspace{7bp}
+\begin{NRGColumns}
+\subsection*{材料整理}
+下页表格按位置和内容类型登记材料。同一项可以对应多个核对范围，例如图形边界、完整图注和标签释义，分别记录可以提示后续复查。
+
+\subsection*{版面安排}
+正文保持双栏，框文和长表采用通栏。长表需要续页时，在续页重复分组列头，使每项内容都能与其所在的列对应。
+\end{NRGColumns}
+
+\clearpage
+\hypertarget{nrg:table}{}
+{\noindent\sffamily\bfseries\fontsize{10bp}{13bp}\selectfont 表1｜证据材料核对表\par}
+{\sffamily\fontsize{8.15bp}{10.8bp}\selectfont
+\setlength{\tabcolsep}{5bp}
+\setlength{\extrarowheight}{9bp}
+\setlength{\LTpre}{4bp}
+\setlength{\LTpost}{5bp}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt plus 1fill}
+\rowcolors{1}{NRGPale}{NRGBox}
+\begin{longtable}{p{55bp}p{76bp}p{98bp}p{150bp}p{\dimexpr\textwidth-429bp\relax}}
+\hline
+\NRGTableHeadRows
+\endfirsthead
+\hiderowcolors
+\multicolumn{5}{@{}l}{\bfseries\fontsize{10bp}{13bp}\selectfont 表1（续）｜证据材料核对表}\\[4bp]
+\showrowcolors
+\hline
+\NRGTableHeadRows
+\endhead
+\NRGTableRow{首页}{文体与题名}{初始页面正文上方}{核对来源所列文体、英文原题及题名整体层级。}{记录原文顺序。}
+\NRGTableRow{首页}{作者署名}{题名下方及脚注}{将姓名与单位上标逐人对应，并核对共同贡献、通信标记等说明。}{按原文次序记录。}
+\NRGTableRow{首页}{摘要}{完整摘要区}{逐句保留论述对象、研究目的、主要观察和原文限定。}{注明实有段落。}
+\NRGTableRow{首页}{章节目录}{摘要外侧的目录栏}{目录条目及层级应与正文标题对应，并核对跳转位置。}{保持原有层级。}
+\NRGTableRow{首页}{单位与通信}{摘要区底部}{区分单位、地址和通信作者，保留单位并列及共用关系。}{按上标索引。}
+\NRGTableRow{正文}{章与节}{文章各节的开始处}{从原页判断标题与首段是否跨页或跨栏。}{记录标题起点。}
+\NRGTableRow{正文}{连续论述}{正文中的全部段落}{先读左栏再读右栏，连接跨页或隔图延续的句子。}{按来源页定位。}
+\NRGTableRow{正文}{比较与限定}{数据和主张所在的段落}{核对比较对象、数值方向、否定词及证据强度。}{逐项核对。}
+\NRGTableRow{正文}{术语与缩写}{首次出现及后续使用处}{首次展开概念、定义和简称，后文可以沿用同一简称。}{记录中英文对应。}
+\NRGTableRow{正文}{引文}{引用标记及英文条目}{引文保留原编号和范围，跳转目标与所引条目一致。}{逐一验证链接。}
+\NRGTableRow{图像}{科学图与面板}{每幅图的完整区域}{识别边界、标尺、图例和各面板，确认都留在图内。}{保留原图顺序。}
+\NRGTableRow{图像}{完整图注}{对应图的题注区域}{核对分面、比较范围、统计说明、缩写和转载字段。}{用原图号索引。}
+\NRGTableRow{图像}{标签释义}{图中各位置和图例}{图内文字可在图旁或文末给出中文对应，数值与单位保留。}{按分面排列。}
+\NRGTableRow{表格}{跨页结构}{表首、续表与表末}{识别分组列头、合并行和脚注，保持其所属数据范围。}{续页重复列头。}
+\NRGTableRow{表格}{行列内容}{每一个数据单元格}{检查各值所属行列、符号和单位，维持原来的分组关系。}{注明缺项的原标记。}
+\NRGTableRow{框文}{独立条目}{正文外的说明区域}{检查框文标题、全部条目、完整段落及所引文献。}{按原框号关联。}
+\NRGTableRow{书目}{英文条目}{文中各组参考文献}{逐条核对作者、题名、期刊和页码，保留英文及原顺序。}{链接到原编号。}
+\NRGTableRow{书目}{重点文献评注}{对应书目之后的独立评注}{翻译原作者对研究的评介，并明确对应的英文条目。}{按关联条目标记。}
+\NRGTableRow{书目}{来源链接}{书目条目或文末出处}{核对 DOI 或文献链接是否归属于所列来源。}{引用实际标识。}
+\NRGTableRow{声明}{作者与贡献}{原文声明区}{保持不同意见或贡献说明的原有范围及作者对应。}{逐项保留。}
+\NRGTableRow{声明}{资助和利益}{原文声明区}{核对基金名称、编号及利益关系。}{保留原分类。}
+\NRGTableRow{声明}{出版与许可}{正文后或原页脚}{核对出版年份、卷期、原刊页码与版权对应的依据。}{记录实际来源。}
+\NRGTableRow{附件}{补充内容}{正文提及或随文提供处}{按实际取得的材料确认附件范围，记录原编号和对应关系。}{备注文件状态。}
+\NRGTableRow{附件}{附录索引}{补充说明与附录开头}{按原顺序核对附录的标题、编号及其所指的内容。}{记录起始位置。}
+\NRGTableRow{交付}{正文内部跳转}{目录与各处交叉引用}{核对每处定位链接是否抵达正确的标题、图表或书目。}{按目标编号核对。}
+\NRGTableRow{交付}{文末来源信息}{最后的原文信息块}{录入作者、英文原题、期刊、年份、卷期页和 DOI。}{保留源文件版本。}
+\NRGTableRow{交付}{版面检查}{中文稿各页}{核对字号、行距、留白、页脚、图注和续表的可读性。}{以最终页码记录。}
+\end{longtable}
+\noindent 表内条目用于演示需要核对的材料范围。表中无实验数据和正式研究结论。\par}
+
+\vspace{9bp}
+\begin{NRGColumns}
+\hypertarget{nrg:statements}{}
+\section*{声明}
+正文、图表和框文均为原创中性示例。作者和单位均为占位。此文件采用普通文字刊名，作为非官方版式示例供学术交流。出版物版权归原作者及出版商所有。
+
+\SampleBibliography
+
+\section*{原文信息}
+正式稿件在此列出原作者、完整英文原题、期刊、原刊年份、卷期、页码或文章号、DOI，以及原文载明的提交、接受或在线发表信息。本示例的出版字段均为占位。
+\end{NRGColumns}
+\end{document}
