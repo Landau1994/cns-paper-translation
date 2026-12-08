@@ -1,0 +1,241 @@
+% Neutral Chinese layout sample. Build twice with XeLaTeX.
+% Text, vector diagram and table are original placeholders. No source content or logo.
+\PassOptionsToPackage{no-math}{fontspec}
+\documentclass[UTF8,fontset=none,scheme=plain]{ctexart}
+\usepackage[paperwidth=595.276bp,paperheight=790.866bp,left=39.685bp,right=34.016bp,top=112bp,bottom=47bp]{geometry}
+\usepackage{amsmath,amssymb,xcolor,multicol,array,tabularx,booktabs,tikz,hyperref}
+\usetikzlibrary{arrows.meta,positioning}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\IfFontExistsTF{Noto Serif CJK SC}{\setCJKmainfont{Noto Serif CJK SC}}{%
+  \setCJKmainfont[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}}
+\IfFontExistsTF{Noto Sans CJK SC}{\setCJKsansfont{Noto Sans CJK SC}}{%
+  \setCJKsansfont[BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}}
+\definecolor{NMITeal}{rgb}{0,.6049897075,.7349965572}
+\definecolor{NMIBlue}{HTML}{0068A5}
+\definecolor{NMIBox}{rgb}{.924987,.918990,.873991}
+\definecolor{NMIReportRed}{HTML}{ED1C24}
+\hypersetup{colorlinks=true,linkcolor=NMIBlue,urlcolor=NMIBlue,
+  pdftitle={Nature Machine Intelligence 风格中文中性样板},pdfauthor={非官方中性样板},
+  pdfsubject={Original neutral layout demonstration}}
+\pagestyle{empty}
+\raggedbottom
+\setlength{\columnsep}{11.3bp}
+\setlength{\multicolsep}{0pt}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{1.2bp}
+\setlength{\emergencystretch}{2em}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus .1pt
+\renewcommand{\normalsize}{\fontsize{9.1bp}{12.1bp}\selectfont}
+\ctexset{section={format=\bfseries\fontsize{11.5bp}{14.5bp}\selectfont,beforeskip=8bp,afterskip=3bp},
+  subsection={format=\bfseries\fontsize{9.5bp}{12bp}\selectfont,beforeskip=6bp,afterskip=2bp}}
+\newcommand{\NMICite}[1]{\textsuperscript{\hyperlink{ref:#1}{#1}}}
+\newcommand{\NMIRule}{\hrule height .33bp\relax}
+\newif\ifNMIReport
+\newcommand{\NMIArticleHeader}[2]{%
+  \node[anchor=base west,inner sep=0,font=\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont]
+    at ([xshift=39.685bp,yshift=-#1bp]current page.north west) {研究论文};
+  \node[anchor=base east,inner sep=0,text=NMIBlue,font=\sffamily\fontsize{8bp}{10bp}\selectfont]
+    at ([xshift=561.26bp,yshift=-#1bp]current page.north west) {DOI 按目标原文填写};
+  \draw[line width=.35bp] ([xshift=39.685bp,yshift=-#2bp]current page.north west)
+    -- ([xshift=561.26bp,yshift=-#2bp]current page.north west);}
+\AddToHook{shipout/foreground}{%
+  \begin{tikzpicture}[remember picture,overlay]
+  \ifNMIReport
+    \fill[NMIReportRed] ([xshift=-13bp,yshift=-23bp]current page.north east)
+      rectangle ([xshift=-33bp,yshift=23bp]current page.south east);
+    \node[anchor=west,rotate=-90,text=white,inner sep=0,font=\sffamily\fontsize{7.8bp}{10bp}\selectfont]
+      at ([xshift=-23bp,yshift=-43bp]current page.north east) {Nature Portfolio\quad 研究报告摘要};
+    \node[text=white,inner sep=0,font=\sffamily\fontsize{8bp}{10bp}\selectfont]
+      at ([xshift=-23bp,yshift=35bp]current page.south east) {1};
+  \else
+    \ifnum\value{page}=1\relax
+      \draw[NMITeal,line width=3.5bp] ([xshift=39.685bp,yshift=-36.46bp]current page.north west)
+        -- ([xshift=561.26bp,yshift=-36.46bp]current page.north west);
+      \node[anchor=base west,inner sep=0,font=\bfseries\fontsize{18bp}{21bp}\selectfont]
+        at ([xshift=39.685bp,yshift=-54bp]current page.north west) {nature machine intelligence};
+      \NMIArticleHeader{102.7}{109.09}
+    \else
+      \NMIArticleHeader{31.6}{38.04}
+    \fi
+    \draw[line width=.35bp] ([xshift=39.685bp,yshift=-754.52bp]current page.north west)
+      -- ([xshift=561.26bp,yshift=-754.52bp]current page.north west);
+    \node[anchor=base west,inner sep=0,font=\sffamily\fontsize{7.4bp}{9bp}\selectfont]
+      at ([xshift=39.685bp,yshift=-768.4bp]current page.north west)
+      {\textcolor{NMIBlue}{Nature Machine Intelligence}\,|\,卷期与原刊页码待填};
+    \node[anchor=base east,inner sep=0,font=\sffamily\fontsize{7.4bp}{9bp}\selectfont]
+      at ([xshift=561.26bp,yshift=-768.4bp]current page.north west) {非官方中性样板\quad 中文译页\ \thepage};
+  \fi
+  \end{tikzpicture}}
+\newcommand{\NMIDate}[1]{\noindent\strut #1\par\vspace{3.9bp}\NMIRule\vspace{3.6bp}}
+\newcommand{\NMIReportHeading}[1]{\par\vspace{14bp}%
+  {\color{NMIReportRed}\noindent\fontsize{15bp}{18bp}\selectfont #1\par\vspace{2.5bp}\NMIRule}%
+  \vspace{5bp}}
+\newcommand{\NMIReportField}[2]{\noindent\begin{tabularx}{\linewidth}{@{}p{92bp}X@{}}
+  #1 & {\setlength{\fboxsep}{4bp}\fcolorbox{black!27}{black!2}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\raggedright\strut #2\strut}}}\end{tabularx}\par\vspace{3bp}}
+\newcommand{\NMIChecked}{\ensuremath{\boxtimes}}
+\newcommand{\NMIEmpty}{\ensuremath{\square}}
+\newcommand{\NMIReportItem}[3]{#1 & #2 & #3\\[2bp]}
+
+\begin{document}\normalsize
+{\noindent\bfseries\fontsize{26bp}{29bp}\selectfont
+从图文材料的整理到独立记录的核查\\可编辑中文研究稿的版面示例\par}
+\vspace{23bp}\NMIRule\vspace{3.3bp}
+\noindent\begin{minipage}[t]{167.8bp}\vspace{0pt}
+  \sffamily\fontsize{8.1bp}{10.7bp}\selectfont\setlength{\parindent}{0pt}
+  \NMIDate{\textbf{收稿：}20XX 年 X 月 X 日}
+  \NMIDate{\textbf{接受：}20XX 年 X 月 X 日}
+  \NMIDate{在线发表：20XX 年 X 月 X 日}
+  \NMIDate{出版版本信息待填}
+\end{minipage}\hfill
+\begin{minipage}[t]{343.93bp}\vspace{0pt}
+  {\sffamily\bfseries\fontsize{9.2bp}{12.1bp}\selectfont\noindent
+  示例作者甲\textsuperscript{1}、示例作者乙\textsuperscript{2}、示例作者丙\textsuperscript{1,2}、示例作者丁\textsuperscript{2}、示例作者戊\textsuperscript{1,*}\par}
+  \vspace{18bp}\NMIRule\vspace{5bp}
+  {\setlength{\parindent}{0pt}\fontsize{10.7bp}{14bp}\selectfont
+  纸面资料经转换后，可按原有阅读顺序整理为可编辑文稿。本示例以一份虚构的图文记录演示如何在正文引用独立资料、同时保留图像和说明，并在末尾附上用于核对字段的报告摘要。示例先区分叙述性文字、附有编号的图表及按字段填写的记录，依次为各类材料建立索引，然后检查转入可编辑文稿后能否定位到相同内容。索引给出正文与图表之间的对应，版面上的连续文字则维持读者的阅读顺序。两者在跨页的位置需要分别核对。若同一条说明在版面上分成若干部分，可先识别该说明的起止，再将完整内容置于对应图表附近。图中如果只有字母和符号，图注应说明每个标记的含义。表格的列名、各行数据和表脚注也需要维持原有联系，尤其是在表脚注附有具体单位或适用范围时。引用连接正文与文末条目，图中分组标签连接面板与图注，独立报告表记录适用性与实际填写内容。报告字段若只勾选了状态，可以按勾选项如实排布。带有说明文字的字段应保留实际回答，避免从正文回填表单没有提供的信息。首页提供出版日期和作者署名，并在连续摘要之下接入双栏正文。正文页以通栏图表承载较宽的内容，图注仍在双栏内依次阅读。带独立题名的框文容纳定义和推导，同页的其他文字沿用原有的阅读方向。日期、署名、图表和报告字段均采用可以替换的中性示例。实际编排时，根据题名长度、署名行数及图表高度自然安排这些模块的位置，并在输出前确认它们均来自同一版本。\par}
+\end{minipage}\par
+\vspace{13bp}
+\begin{multicols}{2}
+编辑图文资料时，题名、摘要与正文各自有明确边界。示例中的第一段跟随摘要，在双栏页面内交代文稿的阅读方式。文内说明与书目保持追溯关系，这里的蓝色上标可跳转到对应演示条目\NMICite{1}。文本中的符号、数字或加粗项，应保留清晰的指向。若行末恰好出现缩写或上下标，须查看后续文字能否按预期在同一栏继续。
+
+原文与译稿之间的对应可以通过篇、节、段及图表编号建立。遇到跨页续句，应以逻辑段落为准，避免将页眉或图注并入正文。题名和日期仍应按所用版本逐项填写。不同版本的日期属于各自的出版记录，不能从前后日期的顺序推算缺项。
+
+首页作者区以示例姓名展示上标如何连接底部单位脚注。接下来的一页包含一幅可编辑矢量流程图和一张小表，图注的左右两栏保持同一个编号和连续的阅读顺序。摘要后的正文可根据所需篇幅调整列高。返修时，版式变化应独立核查，避免同时改变正文、图注和文献的对应关系。
+
+检查页面时还应阅读栏尾与下一栏起首，确认句子没有因清稿而失去后半段。单位所在的底部分隔线及出版页脚各有独立的位置。期刊卷期、原刊页码与中文译页另行记录，读者可在重排后依然辨认所使用的版本。
+
+若提供了报告表，可将表单标题和字段标签与所填内容一并保留。版面可采用独立附页，使正文的标引仍指向单独的报告材料，便于按条目查看记录。
+
+编排完成后宜检查正文引文跳转、图表清晰度和字段内容。页面渲染便于确认图像有无截断，内容记录便于辨认文字是否完整。两项检查可在同一来源版本下分别进行。
+\end{multicols}
+\vfill
+\NMIRule\vspace{4bp}
+{\sffamily\fontsize{7.2bp}{9.3bp}\selectfont\noindent
+\textsuperscript{1}示例记录工作组（中性占位）。\quad
+\textsuperscript{2}示例版面工作组（中性占位）。\par
+\noindent * 通信作者及联系方式按目标原文填写。\par}
+
+\newgeometry{left=39.685bp,right=34.016bp,top=49bp,bottom=48bp}
+\noindent\makebox[\linewidth][c]{\begin{minipage}{.84\linewidth}
+\sffamily\fontsize{8.5bp}{10.5bp}\selectfont
+\noindent\textbf{a}\par\vspace{4bp}
+\centering
+\begin{tikzpicture}[node distance=27bp,>=Stealth,
+  stage/.style={rounded corners=2bp,draw=black!60,line width=.6bp,minimum width=86bp,
+    minimum height=29bp,fill=NMITeal!7,align=center,font=\sffamily\fontsize{8.4bp}{10.3bp}\selectfont}]
+  \node[stage] (source) {材料目录};
+  \node[stage,right=of source] (annotate) {独立标注};
+  \node[stage,right=of annotate] (check) {合并核查};
+  \draw[->,line width=.7bp] (source) -- (annotate);
+  \draw[->,line width=.7bp] (annotate) -- (check);
+  \node[below=6bp of source,font=\sffamily\footnotesize,text=black!65] {登记页与编号};
+  \node[below=6bp of annotate,font=\sffamily\footnotesize,text=black!65] {核对段落与图表};
+  \node[below=6bp of check,font=\sffamily\footnotesize,text=black!65] {复核对应记录};
+\end{tikzpicture}\par\vspace{14bp}
+{\setlength{\fboxsep}{6bp}\noindent\fcolorbox{black!55}{black!4}{%
+  \begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+  \raggedright\fontsize{7.8bp}{10.7bp}\selectfont
+  \textbf{对应关系的独立检查}\par\vspace{2bp}
+  行内标记用于定位所述段落。面板字母用于定位图中的具体对象。填写字段指向原材料上的对应表项。
+  \end{minipage}}\par}\vspace{11bp}
+\raggedright\textbf{b}\par\vspace{3bp}
+{\fontsize{7.8bp}{10.2bp}\selectfont\setlength{\tabcolsep}{6bp}\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+资料 & 记录字段 & 对应结果\\
+\midrule
+文本 & 章节、段落和引文编号 & 对应可编辑正文\\[3bp]
+图表 & 面板、图注和缩写 & 对应完整说明\\[3bp]
+附表 & 登记项与所填状态 & 对应记录项目\\[3bp]
+书目 & 条目编号和出版信息 & 对应正文上标\\[3bp]
+出处 & 使用版本与出处字段 & 对应归档版本\\[3bp]
+\bottomrule\end{tabularx}}\par
+\end{minipage}}\par\vspace{8bp}
+\begingroup\fontsize{7.7bp}{9.7bp}\selectfont\setlength{\parindent}{0pt}
+\noindent\begin{minipage}[t]{\dimexpr(\linewidth-\columnsep)/2\relax}
+\textbf{图1｜图文归档的示例结构。a，}原创矢量图演示从材料目录到核查完成的阅读顺序，各节点均为排版占位。箭头连接相邻步骤，便于读者找到面板中的三个阶段。灰框登记各类资料使用的定位方式。
+\end{minipage}\hfill
+\begin{minipage}[t]{\dimexpr(\linewidth-\columnsep)/2\relax}
+\textbf{b，}表格示出不同记录字段如何与归档后的文稿内容对应。正文和补充表格各自使用独立的字段，从图注即可查到各列的记录对象。两栏图注共用图号，所有字段均为虚构示例，无实验数据。
+\end{minipage}\par
+\endgroup\vspace{7bp}\NMIRule\vspace{11bp}
+
+\noindent\begin{minipage}[t]{\dimexpr(\linewidth-\columnsep)/2\relax}\vspace{0pt}
+\setlength{\fboxsep}{8bp}
+\noindent\colorbox{NMIBox}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+  \sffamily\fontsize{8.25bp}{11.25bp}\selectfont\setlength{\parindent}{0pt}
+  {\bfseries\fontsize{11bp}{13bp}\selectfont 框1\par}\vspace{3.7bp}\NMIRule\vspace{5bp}
+  {\normalfont\bfseries\fontsize{16bp}{19bp}\selectfont 记录集合的对应比例\par}\vspace{5bp}\NMIRule\vspace{6bp}
+  设 $A$ 为待核对条目的集合，$B$ 为已经建立对应关系的条目集合。若 $A$ 非空，可以用下式说明待核对范围内的对应比例：
+  \[
+     r=\frac{\lvert A\cap B\rvert}{\lvert A\rvert}.
+  \]
+  分子和分母分别表示已建立对应的待核对条目数及待核对条目总数。$B$ 可能包含其他版本中的记录，交集只计入属于本次范围的条目。若 $A$ 中的条目均建立了对应，则 $r=1$。式中各符号应与框首定义逐项对应。\par\smallskip
+  例如，某条记录只出现在归档清单，未列入本次待核对范围，该条目属于 $B$，但不计入 $A\cap B$。另一方面，尚未在归档清单中找到的待核对条目仍计入分母。此处只演示表达式和相邻说明的排法。\par\smallskip
+  中性框文示范浅米底、编号、题名与公式层级。内文和相邻段落连续排布时，应先确定两者的阅读顺序和引用位置。\par
+\end{minipage}}\par
+\vspace{7bp}
+独立框文结束后，同栏仍可接续原来的论述。正文所用条目编号应与图表中使用的编号一致。框文位置随篇幅调整，内容可紧邻首次提到该框的段落。
+
+当期刊原文的框文跨越多个正文段落时，可以按完整内容建立单独记录，正文保留自己的阅读顺序。与框文之间的引用应沿用源稿的编号。
+\end{minipage}\hfill
+\begin{minipage}[t]{\dimexpr(\linewidth-\columnsep)/2\relax}\vspace{0pt}
+\subsection*{图文与正文的衔接}
+图中两个面板合用完整图注。图表前后的文字仍按左右栏顺序排布。正式文稿中的图注应保留原稿解释的各个对象，并使注释与相应面板一一对应。若图内使用字母和符号，中文图注应保留这些可定位标记。
+\subsection*{附带材料}
+在源文中，补充材料的标引和实际随文提供的附页可能各有位置。独立附页按其自身顺序阅读。附页中的选项及报告状态可以用清晰的方框标记，字段中的说明则排入文本框。相关著录信息可统一列在全文结束处，便于从正文及图表回溯到所依据的出版版本\NMICite{2}。
+\subsection*{核对顺序}
+如果原材料依次列出图、表和附页，可以逐项登记这些对象并按对应位置核对文字。长图注按完整段落排入版面。每栏的末行与下一栏的首行应能合成同一段论述，文末条目的链接则应跳转到对应的参考文献。
+\subsection*{声明}
+实际任务应按所给版本分别保留数据与代码可用性、致谢、作者贡献、资助、利益冲突和许可说明。此处只有独立声明的位置示例。
+\subsection*{参考文献}
+{\fontsize{7.7bp}{10bp}\selectfont\setlength{\parindent}{0pt}
+\hypertarget{ref:1}{}1. Example Author A. A specimen entry for a source list. Example Journal. Publication fields to be supplied from the target article.（中性占位。）\par\smallskip
+\hypertarget{ref:2}{}2. Example Author B. A specimen entry for appendix material. Example Journal. Supplement details to be supplied from the target article.（中性占位。）\par}
+\end{minipage}
+
+% The supplied report-form design uses a taller sheet; this preview keeps one paper size.
+\newgeometry{left=18bp,right=46bp,top=35bp,bottom=38bp}
+\NMIReporttrue
+\sffamily\fontsize{8.3bp}{11bp}\selectfont\setlength{\parindent}{0pt}
+\noindent\begin{minipage}[t]{.46\linewidth}\vspace{0pt}
+  {\rmfamily\bfseries\fontsize{21bp}{25bp}\selectfont Nature Portfolio\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{.49\linewidth}\vspace{0pt}
+  \textbf{通信作者}\hfill 示例作者戊（中性占位）\par\NMIRule\vspace{3bp}
+  \textbf{作者最后更新}\hfill 20XX 年 X 月 X 日\par\NMIRule
+\end{minipage}\par\vspace{4bp}
+\NMIReportHeading{研究报告摘要}
+本页是原创中性表单演示，示范从可见选框、类别列表和填写字段恢复源文结构。实际译稿应逐项保留随所给文件附带的报告内容。
+
+\NMIReportHeading{统计与记录}
+下方选框演示填写状态，所填记录均为虚构占位。\par\vspace{5bp}
+\noindent\begin{tabularx}{\linewidth}{@{}ccX@{}}
+不适用 & 已确认 & 登记项目\\[3bp]
+\NMIReportItem{\NMIEmpty}{\NMIChecked}{材料记录与对应版本已登记。}
+\NMIReportItem{\NMIChecked}{\NMIEmpty}{独立重复测量。}
+\NMIReportItem{\NMIEmpty}{\NMIChecked}{图注中的缩写、编号与对应的标注已登记。}
+\end{tabularx}
+
+\NMIReportHeading{软件、代码与资料}
+\NMIReportField{数据采集}{示例字段：不适用。}
+\NMIReportField{文稿整理}{示例字段：使用通用排版工具，实际工具应根据所给记录填写。}
+\NMIReportField{资料来源}{示例字段：中性文稿、原创矢量图与占位书目。}
+
+\NMIReportHeading{研究对象及资料使用}
+\NMIReportField{研究对象}{不适用。}
+\NMIReportField{批准与授权}{不适用。}
+
+\NMIReportHeading{按领域填写}
+\NMIChecked\ 版面与资料\hspace{24bp}\NMIEmpty\ 观察记录\hspace{24bp}\NMIEmpty\ 实验记录\par
+
+\NMIReportHeading{研究设计信息}
+\NMIReportField{样本量}{不适用。}
+\NMIReportField{重复与随机化}{不适用。}
+\NMIReportField{材料及系统}{原创中性资料，仅用于中文译稿的版面演示。}
+
+\NMIReportHeading{原文信息}
+作者、英文原题、期刊、出版年、卷期、原刊页码、DOI 和明确载明的在线发表日期均为待替换字段。本示例以普通刊名字样演示非官方中文版面。仅供学术交流，出版物版权归原作者及出版商所有。
+\end{document}
