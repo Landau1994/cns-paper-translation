@@ -1,11 +1,11 @@
 ---
 name: cns-paper-translation
-description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户提供的英文研究论文、综述或指南完整译成中文，参照原刊版式制作可编辑稿与PDF。内置Cell、Nature、Science样板及Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Biotechnology、Nature Methods、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal扩展，另含Circulation及EHJ指南变体与A4单栏预印本；保留科学数据与引文，处理下载来源信息并附文末原文信息。用于全文汉化、期刊样式排版或已有译稿修订；仅摘要解读、文献检索或论文原创写作不需要此技能。
+description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户提供的英文研究论文、综述或指南完整译成中文，参照原刊版式制作可编辑稿与PDF。内置Cell、Nature、Science样板及Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Biotechnology、Nature Methods、Nature Machine Intelligence、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal扩展，另含Circulation及EHJ指南变体与A4单栏预印本；保留科学数据与引文，处理下载来源信息并附文末原文信息。用于全文汉化、期刊样式排版或已有译稿修订；仅摘要解读、文献检索或论文原创写作不需要此技能。
 ---
 
 # CNS 论文汉化
 
-把论文译得完整，也把它排得像论文。以 **Cell / Nature / Science 三套可编译样板**作为入口，提供 Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Biotechnology、Nature Methods、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal 扩展、两种指南变体及A4单栏预印本；其他期刊先从原文提取版式再适配。样板是已完成中文译稿的可复用设计，不是期刊官方模板，也不承诺中文与英文逐页相同。
+把论文译得完整，也把它排得像论文。以 **Cell / Nature / Science 三套可编译样板**作为入口，提供 Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Biotechnology、Nature Methods、Nature Machine Intelligence、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal 扩展、两种指南变体及A4单栏预印本；其他期刊先从原文提取版式再适配。样板是已完成中文译稿的可复用设计，不是期刊官方模板，也不承诺中文与英文逐页相同。
 
 ## 选择入口
 
@@ -41,6 +41,7 @@ description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户�
 | Nature Reviews Genetics | [nature-reviews-genetics.tex](assets/templates/nature-reviews-genetics.tex) | 每页红色顶线、轻字重单行题名、独立摘要目录、侧置图注、灰蓝双栏框文及条带跨页表 |
 | Nature Biotechnology | [nature-biotechnology.tex](assets/templates/nature-biotechnology.tex) | 简讯首页黄色顶线、约1:2日期/摘要区、双栏数学正文、蓝色上标 |
 | Nature Methods | [nature-methods.tex](assets/templates/nature-methods.tex) | 橙色首页顶线、约1:2日期/摘要区、双栏正文、通栏表/框/图、蓝色上标 |
+| Nature Machine Intelligence | [nature-machine-intelligence.tex](assets/templates/nature-machine-intelligence.tex) | 青蓝首页顶线、日期／作者摘要、双栏、通栏图、米灰框及红色报告附页 |
 | Nature Cardiovascular Research | [nature-cardiovascular-research.tex](assets/templates/nature-cardiovascular-research.tex) | 粉红首页顶线、Letter／提前在线 Article、约1:2日期/作者摘要区、同页双栏、Article 文末通栏单位 |
 | Cardiovascular Research | [cardiovascular-research.tex](assets/templates/cardiovascular-research.tex) | 橙红细线与层级、黑色通栏题名、通栏米底结构化摘要、无衬线双栏、书目后灰底转化展望 |
 | Circulation Research | [circulation-research.tex](assets/templates/circulation-research.tex) | 蓝色综述类型线、全宽摘要同页接双栏、长缩写框、通栏图注、黑色上标 |
@@ -48,7 +49,9 @@ description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户�
 | A4 单栏预印本 | [preprint.tex](assets/templates/preprint.tex) | 黑白无衬线单栏、全宽题名作者与加粗连续摘要、蓝色数字上标、公式及可续页伪代码 |
 | EHJ／ESC 指南 | [european-heart-journal-guideline.tex](assets/templates/european-heart-journal-guideline.tex) | 黑色粗题名和任务组首页、深红层级、推荐内容/Class/LOE分列 |
 
-总览仅展示9本期刊各一张首页，采用3列×3行：第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。全部22本期刊及1个预印本类别、25套样板和82页单独演示仍完整保留；其余13本期刊、其他首页、图文、长表及框文见各期刊PDF。使用 `scripts/make_overview.py` 从已核验首页重建总览，同步计数与说明。
+总览仅展示9本期刊各一张首页，采用3列×3行：第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。全部23本期刊及1个预印本类别、26套样板和85页单独演示仍完整保留；其余14本期刊、其他首页、图文、长表及框文见各期刊PDF。使用 `scripts/make_overview.py` 从已核验首页重建总览，同步计数与说明。
+
+Nature Machine Intelligence 的[3页中性演示](assets/previews/nature-machine-intelligence.pdf)覆盖正式刊期 Article 首页、通栏图表与双栏图注、米灰底理论框和红色研究报告附页。青蓝顶线仅用于首页，左侧日期与右侧作者摘要区约为 1:2，作者单位置于首页底部。报告附页展示表单字段、勾选状态及文末原文信息。
 
 Neuron新增[3页原创中性演示](assets/previews/neuron.pdf)：独立图形摘要／Highlights及Authors／Correspondence／In brief、灰色NeuroResource研究首页与完整作者单位、连续蓝色SUMMARY同页接无衬线双栏，以及原创矢量图／完整图注／可续页STAR资源表／声明／英文占位书目和最后出处。实测蓝#0097D1、红#AB4D4C、类型灰#B3B3B3。页顶在印引用框全部使用中性占位，明确区分在印引用年与未来预排刊期；不据预排页脚补造正式发表日期。仅增加单独预览，九刊总览格位保持。
 

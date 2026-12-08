@@ -1,5 +1,5 @@
 {
-  "scope": "Source-inspired profiles extracted from twenty-five verified journal, guideline and preprint configurations and inspected article editions; not universal publisher standards or pixel-accurate replicas.",
+  "scope": "Source-inspired profiles extracted from twenty-six verified journal, guideline and preprint configurations and inspected article editions; not universal publisher standards or pixel-accurate replicas.",
   "unit": "PDF points (bp in TeX; 1/72 inch)",
   "font_policy": {
     "latin_serif": "TeX Gyre Termes",
@@ -527,6 +527,62 @@
       "article_variant_source": "nature-cardiovascular-research-article.tex",
       "preview_pages": 5,
       "overview_policy": "Retain this journal's five pages as a separate preview; include it only in the totals beneath the existing nine panels."
+    },
+    "nature-machine-intelligence": {
+      "reference_edition": "Inspected 2026 formal-issue Article and its appended reporting summary",
+      "paper_pt": [
+        595.276,
+        790.866
+      ],
+      "margins_pt": {
+        "left": 39.685,
+        "right": 34.016,
+        "ordinary_top_rule": 38.036
+      },
+      "column_gap_pt": 11.3,
+      "body_size_leading_pt": [
+        9.1,
+        12.1
+      ],
+      "body_family": "serif",
+      "citations": "Blue numeric superscripts with internal bibliography links",
+      "observed_design": "Cyan opening rule, black serif title, date panel alongside author list and abstract, bottom opening-page affiliation note, two-column article, full-width multipart figures with two-column captions, beige theoretical inset, and red reporting appendix with checkbox matrices",
+      "source_observations": {
+        "top_rule_rgb": [
+          0,
+          0.6049897075,
+          0.7349965572
+        ],
+        "top_rule_span_x_pt": [
+          39.685,
+          561.26
+        ],
+        "top_rule_y_pt": 36.46,
+        "top_rule_width_pt": 3.5,
+        "opening_title_size_pt": 26,
+        "author_abstract_left_x_pt": 217.33,
+        "doi_and_citation_blue_hex": "#0068A5",
+        "theory_inset_rgb": [
+          0.924987,
+          0.91899,
+          0.873991
+        ],
+        "footer_rule_y_pt": 754.52,
+        "reporting_paper_pt": [
+          595.32,
+          841.92
+        ],
+        "reporting_red_hex": "#ED1C24"
+      },
+      "template_adaptation": "Portable Chinese fonts, plain journal lettering, linked neutral references and an original vector and table. The demonstration uses the article paper height throughout, including for the report. The formal issue date and any attached form are inventoried separately.",
+      "file": "nature-machine-intelligence.tex",
+      "preview_pages": 3,
+      "preview_roles": {
+        "1": "Formal-issue research opening, date and author/abstract panels, two-column opening, full-width affiliations",
+        "2": "Original full-width vector and table, two-column caption, beige theory inset, linked example references",
+        "3": "Red reporting appendix, filled neutral fields and checkbox examples, final source fields"
+      },
+      "overview_policy": "Retain the nine existing journal covers; this journal has an individual preview."
     },
     "nature-methods": {
       "reference_edition": "Nature Methods, supplied 2026 Perspective and supplied Analysis edition with unfilled online-publication date",

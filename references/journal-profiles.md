@@ -1,10 +1,10 @@
 # 期刊配置与样板使用
 
-这些配置来自已核验的 Cell 2022 综述与2026年研究论文、Med 2026 Resource研究论文、Nature 2021 综述、Immunity 2025 校样、Science 2026 研究论文、Nature Reviews Cardiology 2024 综述、Nature Cardiovascular Research 2024 Letter 与2026年提前在线 Article 版式、Nature Reviews Neuroscience 2026 综述、Nature Reviews Genetics 2025年9月正式刊期综述、Nature Biotechnology 在线发表于2025年、编入2026年卷期的简讯，Nature Methods 的2026年观点文章与未填写在线日期的分析文章版本，以及 Circulation 的2025年原创研究与 Circulation Research 的2026年综述版本，以及 European Heart Journal 的2023年Advance article转化研究版本。它们是可验证的起点，不是全部文章通用的期刊规格。新任务先比较原文，再决定采用、调整或新增配置。尺寸下列均为 PDF point（LaTeX `bp`，不是 TeX `pt`）。
+这些配置来自已核验的 Cell 2022 综述与2026年研究论文、Med 2026 Resource研究论文、Nature 2021 综述、Immunity 2025 校样、Science 2026 研究论文、Nature Reviews Cardiology 2024 综述、Nature Cardiovascular Research 2024 Letter 与2026年提前在线 Article 版式、Nature Reviews Neuroscience 2026 综述、Nature Reviews Genetics 2025年9月正式刊期综述、Nature Biotechnology 在线发表于2025年、编入2026年卷期的简讯，Nature Methods 的2026年观点文章与未填写在线日期的分析文章版本、Nature Machine Intelligence 的2026年正式刊期 Article 及附载研究报告摘要，以及 Circulation 的2025年原创研究与 Circulation Research 的2026年综述版本，以及 European Heart Journal 的2023年Advance article转化研究版本。它们是可验证的起点，不是全部文章通用的期刊规格。新任务先比较原文，再决定采用、调整或新增配置。尺寸下列均为 PDF point（LaTeX `bp`，不是 TeX `pt`）。
 
 ## 样板的可复用部分
 
-`assets/templates/` 提供25套中性内容的可编译 XeLaTeX 源文件；`assets/previews/` 保留全部22本期刊及1个预印本类别、共82页单独演示PDF及对应页面预览，也可先查看[九本期刊各一张首页的总览（3列×3行）](../assets/previews/overview.png)。第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。其余13本期刊、其他首页、图文、长表及框文均保留在各期刊单独PDF，不进入总览。演示使用普通刊名字样和原生示意占位图，不打包此前论文全文、原图或官方logo。共享文件须与入口文件一起复制到工作目录。
+`assets/templates/` 提供26套中性内容的可编译 XeLaTeX 源文件；`assets/previews/` 保留全部23本期刊及1个预印本类别、共85页单独演示PDF及对应页面预览，也可先查看[九本期刊各一张首页的总览（3列×3行）](../assets/previews/overview.png)。第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。其余14本期刊、其他首页、图文、长表及框文均保留在各期刊单独PDF，不进入总览。演示使用普通刊名字样和原生示意占位图，不打包此前论文全文、原图或官方logo。共享文件须与入口文件一起复制到工作目录。
 
 指南变体另见 [Circulation指南PDF](../assets/previews/circulation-guideline.pdf) 和 [EHJ／ESC指南PDF](../assets/previews/european-heart-journal-guideline.pdf)。两者属于文体扩展，不重复计为期刊，也不占总览格位。
 
@@ -17,7 +17,7 @@ xelatex -interaction=nonstopmode -halt-on-error cell.tex
 xelatex -interaction=nonstopmode -halt-on-error cell.tex
 ```
 
-其余样板分别使用 `nature.tex`、`science.tex`、`immunity.tex`、`nature-reviews-cardiology.tex`、`nature-reviews-neuroscience.tex`、`nature-reviews-genetics.tex`、`nature-biotechnology.tex`、`nature-methods.tex`、`circulation.tex`、`circulation-research.tex`、`european-heart-journal.tex`、`circulation-guideline.tex`、`european-heart-journal-guideline.tex`。需要 XeLaTeX 及相应 TeX 包；字体优先使用本机可用的中文字体并提供 TeX 字体回退。不要将某台机器的 TeX/Python 绝对路径写入通用模板。
+其余样板分别使用 `nature.tex`、`science.tex`、`immunity.tex`、`nature-reviews-cardiology.tex`、`nature-reviews-neuroscience.tex`、`nature-reviews-genetics.tex`、`nature-biotechnology.tex`、`nature-methods.tex`、`nature-machine-intelligence.tex`、`circulation.tex`、`circulation-research.tex`、`european-heart-journal.tex`、`circulation-guideline.tex`、`european-heart-journal-guideline.tex`。需要 XeLaTeX 及相应 TeX 包；字体优先使用本机可用的中文字体并提供 TeX 字体回退。不要将某台机器的 TeX/Python 绝对路径写入通用模板。
 
 实际文章的图形、表格和长书目远超演示；必须重新编译、检查浮动体、渲染全部页面。不要把首次编译页数或样板中的页码写死。
 
@@ -124,6 +124,12 @@ Nature保留原有两页Review演示，并新增两页研究论文Article变体�
 - 提前在线 Article 保留同一纸型、首页粉红线、左右日期和作者摘要分区、常规页左文体／右 DOI 的细线页眉。长题名可自然跨三行。首页底部只提示完整单位位于文末，末尾保留通栏单位、共同贡献和通信信息。原稿在线日期是占位符时注明未填写，缺少正式卷期和页码时保留缺项。
 - [5页预览](../assets/previews/nature-cardiovascular-research.pdf)的前3页为 Letter，后2页为 Article。Article 独立片段随同主入口编译。用可续排的正文填充图注后及各节交界处的余量；按实际图高、图注和可读字号决定浮动位置，避免因沿用原文物理分页出现半空页。
 
+## Nature Machine Intelligence：正式刊期 Article
+
+首页用青蓝色顶线，源 RGB 为 `(0,.6049897075,.7349965572)`，线宽 3.5 bp，从 x39.685 至 x561.26 bp，距页顶 36.46 bp。原文黑色衬线题名为 26 bp，行下横线在 109.09 bp。纸型 595.276×790.866 bp。首页左栏列收稿、接受及在线发表日期，右栏自 x217.33 bp 起排作者及摘要。作者单位在同一页页底。常规页在 y38.04 bp 排文章类型与 DOI 下方的细线，刊期和译页在 y754.52 bp 页脚线下。DOI 和上标引文用蓝色 `#0068A5`。
+
+双栏衬线正文可接通栏图或表，长图注可分双栏。框文底色实测 RGB `(.924987,.918990,.873991)`。若 PDF 随附报告摘要，按原表保留勾选、填写内容及 N/A，包括跨页续答。原报告为近 A4 纸型（595.32×841.92 bp），红色 `#ED1C24` 用于标题、横线和外侧竖条。演示采用主文纸高，并将报告内容集中在一个演示页。正式刊期按原稿所载年份、月份、卷及页码记录。原稿未载明的期号保留缺项。
+
 ## Nature Methods：Perspective / Analysis 扩展
 
 - 已核验两个版本：2026年观点文章，以及在线发表日期仍为 `xx xx xxxx` 的分析文章。纸张均为595.276 × 790.866 bp，左右边距约39.685/35.716，栏距12。源文首页橙色顶线下为刊名、稿件类型与DOI行、通栏题名，再接约1:2的日期窄栏与作者/摘要宽栏；同页进入双栏正文。
@@ -228,7 +234,7 @@ Circulation指南2022与2026的推荐色块并不完全相同，`profiles.json`�
 
 第三页用通栏原创矢量图和完整图注、`longtable`资源表及双栏方法／声明／英文占位书目和文末出处示范。真实资源表逐行保留来源、货号、RRID及数据集编号并续页；实验模型、方法细节、定量统计和实际提供的补充图表各自核对。原刊主文页码、电子方法页码和PDF物理页分别记录，不能按主文终页截断全文。图形摘要、要点、简介与正文摘要仍为独立覆盖项。
 
-复制整个模板目录，或保留`common.tex`和`sample-body.tex`依赖；以XeLaTeX编译两次并渲染全部页面。三页人工分页仅用于中性演示，完整论文自然重排。全部内容、虚构作者单位、矢量图与资源行均为原创中性占位，无真实论文全文、作者、DOI、数据、原图、邮箱、下载标记或官方标识。仅保留单独预览，不增加九刊总览格位；全套为22刊及1个预印本类别、25模板、82页。
+复制整个模板目录，或保留`common.tex`和`sample-body.tex`依赖；以XeLaTeX编译两次并渲染全部页面。三页人工分页仅用于中性演示，完整论文自然重排。全部内容、虚构作者单位、矢量图与资源行均为原创中性占位，无真实论文全文、作者、DOI、数据、原图、邮箱、下载标记或官方标识。仅保留单独预览，不增加九刊总览格位；全套为23刊及1个预印本类别、26模板、85页。
 
 仅供学术交流、出版物版权归原作者及出版商所有。
 
@@ -243,7 +249,7 @@ Circulation指南2022与2026的推荐色块并不完全相同，`profiles.json`�
 
 中文题名23/28bp、作者12/15bp、正文9.1/12.1bp、图注7.6/9.2bp与可移植字体为有意适配。普通刊名字样替代ESC和出版商品牌，所有题名、作者单位、图、表、书目与正文均为原创中性占位，无真实论文全文、作者、DOI、数据、原图、邮箱或下载标记。复制时保留`common.tex`和`sample-body.tex`，以XeLaTeX编译两次后逐页渲染检查。
 
-短演示的摘要行、图注及表格使用不可跨页容器；完整长摘要、长图注和长表应按真实内容换为可续页结构，不沿用三页人工分页。提前在线年份和版权年份可早于正式刊期，应分别记录收稿、修回、接受、在线及正式卷期；文件名或DOI年份不代替所给版本的出版身份。仅被引用而未提供的补充附件不计为已翻译。全套为22刊及1个预印本类别、25模板、82页；本刊保留单独预览，不增加九刊总览格位。
+短演示的摘要行、图注及表格使用不可跨页容器；完整长摘要、长图注和长表应按真实内容换为可续页结构，不沿用三页人工分页。提前在线年份和版权年份可早于正式刊期，应分别记录收稿、修回、接受、在线及正式卷期；文件名或DOI年份不代替所给版本的出版身份。仅被引用而未提供的补充附件不计为已翻译。全套为23刊及1个预印本类别、26模板、85页；本刊保留单独预览，不增加九刊总览格位。
 
 仅供学术交流、出版物版权归原作者及出版商所有。
 
@@ -256,7 +262,7 @@ Circulation指南2022与2026的推荐色块并不完全相同，`profiles.json`�
 
 预印本服务器、版本及发布日期应以原文件载明内容为依据；文件属性的生成日期不代表发布日期。没有DOI、期刊卷期或许可信息时说明未载明或不适用，不推断补造。PDF中只给出的补充表描述仍须翻译，但未提供的外部数据表不能标为已取得。主文与补充参考文献编号分开时使用独立引用目标。
 
-该模板与既有22本期刊及两种指南保持独立，作为1个预印本类别计入25套模板和82页总量；九刊3×3总览格位不增加。所有文字、作者单位、代码、公式、表格及示意图均为原创中性占位，不含真实论文题名、作者、DOI、实验数据、原图、邮箱、下载信息或官方标识。仅供学术交流、出版物版权归原作者及出版商所有。
+该模板与既有23本期刊及两种指南保持独立，作为1个预印本类别计入26套模板和85页总量；九刊3×3总览格位不增加。所有文字、作者单位、代码、公式、表格及示意图均为原创中性占位，不含真实论文题名、作者、DOI、实验数据、原图、邮箱、下载信息或官方标识。仅供学术交流、出版物版权归原作者及出版商所有。
 
 ## Neuron：在印NeuroResource与连续摘要
 
@@ -274,6 +280,6 @@ neuron.tex及其3页原创中性演示，依据一次已核验的在印NeuroReso
 
 复制整个模板目录，或保留common.tex与sample-body.tex依赖，以XeLaTeX编译两次并渲染全部页面。本例三页人工分页只服务短演示，真实全文需随完整内容自然重排。geometry的asymmetric使研究首页与普通页采用各自核验的固定左边界，同时保留奇偶页页眉切换。
 
-全部文字、题名、虚构作者单位、矢量图、资源行及书目均为原创中性占位，无真实论文全文、作者、DOI、实验数据、原图、邮箱、下载信息或官方标识。只增加Neuron单独预览，九刊3×3总览的原有面板保持；全套为22刊及1个预印本类别、25模板、82页。
+全部文字、题名、虚构作者单位、矢量图、资源行及书目均为原创中性占位，无真实论文全文、作者、DOI、实验数据、原图、邮箱、下载信息或官方标识。只增加Neuron单独预览，九刊3×3总览的原有面板保持；全套为23刊及1个预印本类别、26模板、85页。
 
 仅供学术交流、出版物版权归原作者及出版商所有。
