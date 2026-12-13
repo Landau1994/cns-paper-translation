@@ -1711,7 +1711,7 @@
         "3": "Supplementary scope and coverage table, linked neutral bibliography, declarations and final source information"
       },
       "metadata_policy": "Keep preprint identity. Verify server, version, explicit release date, DOI or other identifier and license independently; mark absent fields as not stated. PDF creation date is not a publication date. Do not invent journal volume/issue metadata.",
-      "overview_policy": "Keep the nine existing journal panels. Count 23 journals, one separate preprint category and 26 templates.",
+      "overview_policy": "Keep the nine existing journal panels and count this extension in the overview footer.",
       "scope": "Original neutral demonstration only; no real title, author, DOI, data, figure, email, download metadata or official logo.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     },
@@ -1873,7 +1873,7 @@
         "3": "Original full-width vector figure and complete caption, breakable STAR resources table, methods/declarations, linked English placeholder bibliography and final source fields"
       },
       "metadata_policy": "Keep in-press/citation year, preassigned issue date, visible running-footer date, online publication date and PDF creation date separate. When inconsistent or unverified, state the source fields and uncertainty; do not infer publication from a future issue footer. Demo values are 20XX or pending verification.",
-      "overview_policy": "Keep the existing nine-journal 3x3 panels; the full catalogue is 23 journals, one separate preprint category, 26 templates and 86 demonstration pages.",
+      "overview_policy": "Keep the existing nine-journal 3x3 panels and count this extension in the overview footer.",
       "scope": "All demonstration prose, title, fictional authors/affiliations, vector diagrams, resource rows and references are original neutral placeholders. No real paper title, authors, DOI, full text, original image, scientific data, email, download metadata or publisher logo.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     }

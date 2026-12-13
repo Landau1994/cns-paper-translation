@@ -45,7 +45,7 @@ The [four-page Nature Reviews Genetics demonstration](assets/previews/nature-rev
 - **Scoped edits**: Removing a citation box does not trigger a new translation or removal of normal headers and footers.
 - **Editable deliverables**: Produce a Chinese PDF and editable source files, with the original article citation and DOI at the end of a full translation.
 
-## Twenty-six templates
+## Twenty-seven templates
 
 | Template | Main layout features | Citations | Preview |
 |---|---|---|---|
@@ -146,7 +146,7 @@ When the conversation or local project instructions already authorize a specific
 | [SKILL.md](SKILL.md) | Skill entry point, workflow, and scope |
 | [agents/openai.yaml](agents/openai.yaml) | Display name and default invocation prompt |
 | [references/](references/) | Journal profiles, content organization, and acceptance checks |
-| [assets/templates/](assets/templates/) | Twenty-six XeLaTeX templates and shared files |
+| [assets/templates/](assets/templates/) | Twenty-seven XeLaTeX templates and shared files |
 | [assets/previews/](assets/previews/) | Sample PDFs, page PNGs, and template overview |
 | [scripts/audit_pdf.py](scripts/audit_pdf.py) | Read-only checks for specified download text, internal PDF links, and compilation logs |
 | [scripts/output_names.py](scripts/output_names.py) | Plan consistent translation PDF/source-ZIP names and check collisions without changing files |
