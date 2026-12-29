@@ -1,11 +1,11 @@
 ---
 name: cns-paper-translation
-description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户提供的英文研究论文、综述或指南完整译成中文，参照原刊版式制作可编辑稿与PDF。内置Cell、Nature、Science样板及Science Immunology、Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Biotechnology、Nature Methods、Nature Machine Intelligence、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal扩展，另含Circulation及EHJ指南变体与A4单栏预印本；保留科学数据与引文，处理下载来源信息并附文末原文信息。用于全文汉化、期刊样式排版或已有译稿修订；仅摘要解读、文献检索或论文原创写作不需要此技能。
+description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户提供的英文研究论文、综述或指南完整译成中文，参照原刊版式制作可编辑稿与PDF。内置Cell、Nature、Science样板及Science Immunology、Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Reviews Molecular Cell Biology、Nature Biotechnology、Nature Methods、Nature Machine Intelligence、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal扩展，另含Circulation及EHJ指南变体与A4单栏预印本；保留科学数据与引文，处理下载来源信息并附文末原文信息。用于全文汉化、期刊样式排版或已有译稿修订；仅摘要解读、文献检索或论文原创写作不需要此技能。
 ---
 
 # CNS 论文汉化
 
-把论文译得完整，也把它排得像论文。以 **Cell / Nature / Science 三套可编译样板**作为入口，提供 Science Immunology、Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Biotechnology、Nature Methods、Nature Machine Intelligence、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal 扩展、两种指南变体及A4单栏预印本；其他期刊先从原文提取版式再适配。样板是已完成中文译稿的可复用设计，不是期刊官方模板，也不承诺中文与英文逐页相同。
+把论文译得完整，也把它排得像论文。以 **Cell / Nature / Science 三套可编译样板**作为入口，提供 Science Immunology、Neuron、Developmental Cell、Med、NEJM、The Lancet、JAMA、The BMJ、Nature Genetics、Immunity、Nature Reviews Cardiology、Nature Reviews Neuroscience、Nature Reviews Genetics、Nature Reviews Molecular Cell Biology、Nature Biotechnology、Nature Methods、Nature Machine Intelligence、Nature Cardiovascular Research、Circulation、Circulation Research、Cardiovascular Research、European Heart Journal 扩展、两种指南变体及A4单栏预印本；其他期刊先从原文提取版式再适配。样板是已完成中文译稿的可复用设计，不是期刊官方模板，也不承诺中文与英文逐页相同。
 
 ## 选择入口
 
@@ -40,6 +40,7 @@ description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户�
 | Nature Reviews Cardiology | [nature-reviews-cardiology.tex](assets/templates/nature-reviews-cardiology.tex) | 紫色顶线、独立摘要目录页、蓝色上标、跨页表格 |
 | Nature Reviews Neuroscience | [nature-reviews-neuroscience.tex](assets/templates/nature-reviews-neuroscience.tex) | 每页绿色顶线、轻字重题名、独立摘要目录页、蓝色上标、汇总表/框文/术语表 |
 | Nature Reviews Genetics | [nature-reviews-genetics.tex](assets/templates/nature-reviews-genetics.tex) | 每页红色顶线、轻字重单行题名、独立摘要目录、侧置图注、灰蓝双栏框文及条带跨页表 |
+| Nature Reviews Molecular Cell Biology | [nature-reviews-molecular-cell-biology.tex](assets/templates/nature-reviews-molecular-cell-biology.tex) | 每页蓝色顶线、三行轻字重题名、独立摘要目录、栏内双列术语表、整页图与次页双栏图注、重点文献评注 |
 | Nature Biotechnology | [nature-biotechnology.tex](assets/templates/nature-biotechnology.tex) | 简讯首页黄色顶线、约1:2日期/摘要区、双栏数学正文、蓝色上标 |
 | Nature Methods | [nature-methods.tex](assets/templates/nature-methods.tex) | 橙色首页顶线、约1:2日期/摘要区、双栏正文、通栏表/框/图、蓝色上标 |
 | Nature Machine Intelligence | [nature-machine-intelligence.tex](assets/templates/nature-machine-intelligence.tex) | 青蓝首页顶线、日期／作者摘要、双栏、通栏图、米灰框及红色报告附页 |
@@ -50,7 +51,7 @@ description: CNS论文汉化（亦可称CNS汉化、论文汉化）：将用户�
 | A4 单栏预印本 | [preprint.tex](assets/templates/preprint.tex) | 黑白无衬线单栏、全宽题名作者与加粗连续摘要、蓝色数字上标、公式及可续页伪代码 |
 | EHJ／ESC 指南 | [european-heart-journal-guideline.tex](assets/templates/european-heart-journal-guideline.tex) | 黑色粗题名和任务组首页、深红层级、推荐内容/Class/LOE分列 |
 
-总览仅展示9本期刊各一张首页，采用3列×3行：第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。全部24本期刊及1个预印本类别、27套样板和89页单独演示仍完整保留；其余15本期刊、其他首页、图文、长表及框文见各期刊PDF。使用 `scripts/make_overview.py` 从已核验首页重建总览，同步计数与说明。
+总览仅展示9本期刊各一张首页，采用3列×3行：第一行为Cell／Nature／Science，第二行为NEJM／The Lancet／JAMA，第三行为The BMJ／Circulation／European Heart Journal。全部25本期刊及1个预印本类别、28套样板和93页单独演示仍完整保留；其余16本期刊、其他首页、图文、长表及框文见各期刊PDF。使用 `scripts/make_overview.py` 从已核验首页重建总览，同步计数与说明。
 
 Nature Machine Intelligence 的[3页中性演示](assets/previews/nature-machine-intelligence.pdf)覆盖正式刊期 Article 首页、通栏图表与双栏图注、米灰底理论框和红色研究报告附页。青蓝顶线仅用于首页，左侧日期与右侧作者摘要区约为 1:2，作者单位置于首页底部。报告附页展示表单字段、勾选状态及文末原文信息。
 
@@ -75,6 +76,8 @@ Med新增3页原创中性演示：独立图形摘要／研究要点与右侧作�
 Nature Reviews Neuroscience的4页中性演示覆盖独立摘要目录、双栏图文、汇总表与框文、术语表及文末资料。绿色顶线采用核验的原RGB，每页均保留；轻字重衬线题名以常规字重中文字体适配，不直接套用Nature Reviews Cardiology的紫色主题或粗题名。图注字号与行距为7.6/9.2bp；完整译稿仍按实际图文自然重排。
 
 Nature Reviews Genetics 的[4页中性演示](assets/previews/nature-reviews-genetics.pdf)覆盖轻字重单行题名、独立摘要与章节目录、摘要底部作者单位、双栏图文及旁置完整图注、灰蓝双栏框文、带重复列头的跨页条带表，以及声明、英文占位书目和文末原文信息。每页红色顶线采用实测 RGB `(.930998683,.104997329,.205996796)`（最接近8位色为`#ED1B35`），上标引文和刊名蓝为`#0068A5`。核验原稿的出版身份以刊面所载卷、月、年和页码为准，DOI 单独核对。四页预览独立保留，九刊总览继续沿用原有格位。
+
+Nature Reviews Molecular Cell Biology 的[4页中性演示](assets/previews/nature-reviews-molecular-cell-biology.pdf)采用每页 3.5 bp 蓝色顶线、三行轻字重题名和独立摘要目录页。第 2 页在右栏内分两小栏排术语表，第 3 页用原创矢量图演示整页插图，第 4 页从完整双栏图注接回正文，随后列出带中文重点评注的英文示例书目、声明、相关链接与原文信息。正式刊期与在线发表日期分别核对。该刊单独预览，九刊总览保持原有格位。
 
 A4单栏预印本新增[3页中性演示](assets/previews/preprint.pdf)：全宽题名与作者单位、加粗连续摘要同页接正文，后续展示公式、可续页伪代码、原创图及完整图注、补充覆盖与独立出处。预印本是文档类别，单独计数，不占九刊总览格位。未载明服务器、版本日期或DOI时如实说明；PDF生成时间不作为发布日期，期刊卷期不适用时不补造。
 

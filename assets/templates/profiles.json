@@ -1,5 +1,5 @@
 {
-  "scope": "Source-inspired profiles extracted from twenty-seven verified journal, guideline and preprint configurations and inspected article editions; not universal publisher standards or pixel-accurate replicas.",
+  "scope": "Source-inspired profiles extracted from twenty-eight verified journal, guideline and preprint configurations and inspected article editions; not universal publisher standards or pixel-accurate replicas.",
   "unit": "PDF points (bp in TeX; 1/72 inch)",
   "font_policy": {
     "latin_serif": "TeX Gyre Termes",
@@ -516,6 +516,111 @@
       "scope": "Four original neutral pages. All prose, author and affiliation names, graphics, table fields, and references are demonstration placeholders. No actual paper title, authors, DOI, data, original figures, downloads or publisher marks.",
       "edition_policy": "Use the supplied issue footer for final volume, month/year and pagination. Verify the DOI separately from the cover; do not use its embedded year or the input filename as the issue date. Keep absent online dates or issue numbers as missing.",
       "overview_policy": "Separate four-page preview; preserve all nine selected cover panels in the 3x3 overview.",
+      "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
+    },
+    "nature-reviews-molecular-cell-biology": {
+      "file": "nature-reviews-molecular-cell-biology.tex",
+      "journal": "Nature Reviews Molecular Cell Biology",
+      "journal_id_aliases": [
+        "nrmcb",
+        "nrm"
+      ],
+      "reference_edition": "Review article in the November 2024 issue, volume 25. The date of online publication is given separately near the references.",
+      "paper_pt": [
+        595.276,
+        790.866
+      ],
+      "margins_pt": {
+        "left": 39.685,
+        "right": 34.016,
+        "top": 114,
+        "bottom": 43
+      },
+      "column_gap_pt": 12,
+      "body_family": "serif",
+      "body_size_leading_pt": [
+        9.1,
+        12.1
+      ],
+      "caption_size_leading_pt": [
+        7.6,
+        9.2
+      ],
+      "citations": "Blue superscript numbers linked to English bibliography entries. Keep each translated highlight directly under its source entry.",
+      "preview_pages": 4,
+      "dependencies": [
+        "common.tex",
+        "sample-body.tex"
+      ],
+      "source_observations": {
+        "status": "measured",
+        "paper_bp": [
+          595.276,
+          790.866
+        ],
+        "margins_bp": {
+          "left": 39.685,
+          "right": 34.016
+        },
+        "column_gap_bp": 12,
+        "second_column_x_bp": 306.1417,
+        "blue_rule": {
+          "rgb": [
+            0.023987183,
+            0.357991904,
+            0.667994201
+          ],
+          "nearest_hex": "#065BAA",
+          "x1_bp": 39.685,
+          "x2_bp": 561.26,
+          "cover_y_bp": 35.765625,
+          "even_page_y_bp": 36.113342,
+          "odd_inner_page_y_bp": 35.784912,
+          "width_bp": 3.5,
+          "appears_on_all_pages": true
+        },
+        "link_footer_blue_hex": "#0068A5",
+        "cover": {
+          "title_font": "Harding-Light 34/36bp, three lines in the inspected edition",
+          "author_font": "GraphikNaturel-Semibold 9.25bp",
+          "abstract_font": "HardingText-Regular 12/16bp",
+          "abstract_column_width_bp": 388.346,
+          "contents_column_x_bp": 438.37,
+          "vertical_rule_x_bp": 433.701,
+          "affiliations": "Below the abstract, at the foot of the cover."
+        },
+        "regular_pages": {
+          "type": "Review article, GraphikNaturel-Semibold2 17bp",
+          "upper_content_rule_y_bp": 109.1748,
+          "upper_content_rule_width_bp": 0.35,
+          "body_font": "HardingText-Regular about 8.25/10.75bp",
+          "caption_font": "HardingText-Regular 7/10bp with a bold title and panel labels",
+          "reference_font": "GraphikNaturel-Regular 6/8bp, with selected comments in semibold",
+          "footer_rule_y_bp": 754.516
+        },
+        "glossary": {
+          "location": "Top of right text column, followed by main text",
+          "subcolumn_width_bp": 121.559,
+          "gap_bp": 12,
+          "headword_size_bp": 8.75,
+          "definition_size_leading_bp": [
+            7,
+            10.75
+          ],
+          "entry_rule_width_bp": 0.35
+        }
+      },
+      "observed_design": "Blue rule on every page, wide abstract and narrow section list, two-column body, and a glossary split into two narrower columns. Full-page figures can be followed by their complete caption in two columns above a horizontal separator and resumed prose. Smaller figures share their page with the caption. Acknowledgements, competing interests, peer review, publisher information and a separate related-links list follow the annotated bibliography.",
+      "template_adaptation": "Three-line Chinese title in regular-weight serif at 32/38bp with 1bp extra spacing, abstract 11.5/16bp, body 9.1/12.1bp, captions 7.6/9.2bp and reference entries 7.2/9.6bp. The abstract and contents are 388 and 122bp wide. Glossary definitions use 7.6/10.75bp. TeX Gyre and Noto/Fandol replace commercial fonts. A full-page original TikZ diagram links to the main text. Reflow the document to match the translated content.",
+      "preview_roles": {
+        "1": "Three-line title, author, abstract, linked sections and affiliations",
+        "2": "Two-column body with a two-part glossary nested in the right column",
+        "3": "Full-page original vector illustration of fictional maps and their legend",
+        "4": "Complete two-column caption above resumed text, annotated English references, declarations, related links and source information"
+      },
+      "scope": "Original neutral text and fictional maps. Author, affiliations and references are placeholders. No article text, author names, data, DOI, source artwork, download notices or publisher logos are reproduced.",
+      "edition_policy": "Use the issue footer to determine volume, date and pagination. Record online publication independently and preserve any missing issue number. Verify the full original title against the opening page.",
+      "overview_policy": "Retain a separate four-page preview and the existing nine selected covers in the 3x3 overview.",
       "copyright_notice": "仅供学术交流、出版物版权归原作者及出版商所有"
     },
     "nature-biotechnology": {

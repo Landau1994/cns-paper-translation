@@ -1,0 +1,294 @@
+% Original neutral Review article demonstration. Use XeLaTeX twice.
+% Independent lettering, fictitious maps, placeholder bibliography and metadata.
+\PassOptionsToPackage{no-math}{fontspec}
+\documentclass[UTF8,fontset=none,scheme=plain]{ctexart}
+\usepackage[paperwidth=595.276bp,paperheight=790.866bp,left=39.685bp,right=34.016bp,top=114bp,bottom=43bp,headheight=20bp,headsep=42bp,footskip=24bp]{geometry}
+\input{common.tex}
+\usepackage{multicol}
+\newcommand{\JournalName}{Nature Reviews Molecular Cell Biology}
+\definecolor{ReviewRule}{rgb}{.023987183,.357991904,.667994201}
+\definecolor{ReviewLink}{rgb}{0,.409,.649}
+\definecolor{MapInk}{HTML}{263D55}
+\definecolor{MapLand}{HTML}{F2F0E6}
+\definecolor{MapWater}{HTML}{AEDBEC}
+\definecolor{MapGreen}{HTML}{8DB999}
+\definecolor{MapRed}{HTML}{B85843}
+\hypersetup{linkcolor=ReviewLink,urlcolor=ReviewLink,pdftitle={Nature Reviews Molecular Cell Biology 风格中文中性样板},pdfauthor={原创中性示例}}
+\setlength{\columnsep}{12bp}
+\setlength{\multicolsep}{4bp}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{1.3bp}
+\renewcommand{\normalsize}{\fontsize{9.1bp}{12.1bp}\selectfont}
+\ctexset{section={format=\sffamily\bfseries\fontsize{11bp}{13bp}\selectfont,beforeskip=8bp,afterskip=3bp},subsection={format=\bfseries\fontsize{9.7bp}{12bp}\selectfont,beforeskip=6bp,afterskip=2bp}}
+\newcommand{\ReviewCite}[1]{\textsuperscript{\hyperlink{ref:#1}{#1}}}
+\newenvironment{ReviewColumns}{\begin{multicols}{2}\normalsize}{\end{multicols}}
+\newcommand{\RuleAt}[2]{%
+  \draw[#1] ([xshift=39.685bp,yshift=-#2bp]current page.north west)
+  -- ([xshift=561.26bp,yshift=-#2bp]current page.north west);}
+\AddToHook{shipout/foreground}{\begin{tikzpicture}[remember picture,overlay]
+\ifnum\value{page}=1
+  \RuleAt{ReviewRule,line width=3.5bp}{35.765625}
+  \node[anchor=base west,inner sep=0,font=\sffamily\fontsize{14bp}{17bp}\selectfont]
+    at ([xshift=39.685bp,yshift=-51.95bp]current page.north west){\textbf{nature reviews} molecular cell biology};
+  \node[anchor=base east,inner sep=0,text=ReviewLink,font=\sffamily\fontsize{8bp}{9bp}\selectfont]
+    at ([xshift=561.26bp,yshift=-48.85bp]current page.north west){DOI 按来源填写};
+  \node[anchor=base west,inner sep=0,font=\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont]
+    at ([xshift=39.685bp,yshift=-102.71bp]current page.north west){Review article};
+  \RuleAt{black,line width=.35bp}{109.0905}
+\else
+  \ifodd\value{page}
+    \RuleAt{ReviewRule,line width=3.5bp}{35.784912}
+    \def\ReviewTypeY{54.646}
+  \else
+    \RuleAt{ReviewRule,line width=3.5bp}{36.113342}
+    \def\ReviewTypeY{55.091}
+  \fi
+  \node[anchor=base west,inner sep=0,font=\sffamily\bfseries\fontsize{17bp}{19bp}\selectfont]
+    at ([xshift=39.685bp,yshift=-\ReviewTypeY bp]current page.north west){Review article};
+  \RuleAt{black,line width=.35bp}{109.1748}
+\fi
+\RuleAt{black,line width=.35bp}{754.516}
+\node[anchor=base west,inner sep=0,font=\sffamily\fontsize{7.7bp}{9bp}\selectfont]
+  at ([xshift=39.685bp,yshift=-769.53bp]current page.north west){\textcolor{ReviewLink}{\JournalName}\enspace|\enspace 卷期、年月与页码按来源填写};
+\node[anchor=base east,inner sep=0,font=\sffamily\fontsize{7.3bp}{9bp}\selectfont]
+  at ([xshift=561.26bp,yshift=-769.53bp]current page.north west){非官方中性样板\quad 中文译页\ \thepage};
+\end{tikzpicture}}
+\newcommand{\ReviewEntry}[2]{\hyperlink{#1}{#2}\par\vspace{4bp}\hrule height .35bp\vspace{4bp}}
+\newcommand{\ReviewTerm}[2]{\hrule height .35bp\vspace{3bp}%
+  {\noindent\sffamily\fontsize{8.75bp}{10.75bp}\selectfont #1\par}%
+  {\noindent\sffamily\fontsize{7.6bp}{10.75bp}\selectfont #2\par}\vspace{6bp}}
+\newcommand{\ReviewRef}[3]{\par\noindent\begin{minipage}{\linewidth}
+  \sffamily\fontsize{7.2bp}{9.6bp}\selectfont\raggedright\setlength{\parindent}{0pt}
+  \hangindent=13bp\hangafter=1\hypertarget{ref:#1}{}\makebox[13bp][l]{#1.}#2\par
+  \ifstrempty{#3}{}{\leftskip=13bp\textbf{#3}\par}
+  \end{minipage}\par\vspace{3bp}}
+\newcommand{\ReviewCaptionFont}{\fontsize{7.6bp}{9.2bp}\selectfont\setlength{\parindent}{0pt}}
+% A hand-drawn imaginary inlet. Coordinates below are in the illustration's
+% local frame; no published artwork or geographical measurements are used.
+\newcommand{\MapBase}{%
+  \fill[MapLand] (0,0) rectangle (242,137);
+  \fill[MapGreen!54] (1,92) .. controls (29,80) and (57,105) .. (61,137) -- (1,137) -- cycle;
+  \fill[MapGreen!45] (176,0) .. controls (188,25) and (233,22) .. (242,47) -- (242,0) -- cycle;
+  \foreach \i in {1,2,3}{
+  \draw[MapGreen!80!black,opacity=.5,line width=.55bp] (0,{68+7*\i}) .. controls (38,{60+7*\i}) and ({85-4*\i},105) .. ({85-4*\i},137);
+  \draw[MapGreen!80!black,opacity=.5,line width=.55bp] ({155+5*\i},0) .. controls (180,{44-7*\i}) and (226,{34-7*\i}) .. (242,{65-7*\i});}
+  \fill[MapWater] (0,0) -- (0,58) .. controls (50,55) and (88,25) .. (98,55)
+  .. controls (110,94) and (133,52) .. (154,92)
+  .. controls (171,127) and (201,112) .. (220,137) -- (242,137) -- (242,116)
+  .. controls (208,98) and (189,118) .. (167,80) .. controls (147,48) and (120,77) .. (113,37)
+  .. controls (110,10) and (137,35) .. (151,0) -- cycle;
+  \draw[ReviewLink!65,line width=.65bp] (0,58) .. controls (50,55) and (88,25) .. (98,55)
+  .. controls (110,94) and (133,52) .. (154,92) .. controls (171,127) and (201,112) .. (220,137);
+  \draw[ReviewLink!65,line width=.65bp] (242,116)
+  .. controls (208,98) and (189,118) .. (167,80) .. controls (147,48) and (120,77) .. (113,37)
+  .. controls (110,10) and (137,35) .. (151,0);
+  \draw[MapInk!35,line width=.5bp] (0,0) rectangle (242,137);}
+\newcommand{\MapPoint}[3]{\filldraw[fill=MapInk,draw=white,line width=1bp] (#1,#2) circle (3bp);
+  \node[anchor=south,text=MapInk] at (#1,#2+3) {#3};}
+\newcommand{\PanelTitle}[3]{\node[anchor=west,inner sep=0,font=\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont]
+  at (0,#1) {#2\quad #3};}
+\newcommand{\RouteA}{\draw[MapRed,line width=1.8bp,line cap=round] (25,76) .. controls (70,78) and (98,127) .. (146,106);}
+\newcommand{\RouteB}{\draw[MapInk,line width=1.7bp,dash pattern=on 5bp off 3bp,line cap=round] (25,76) .. controls (63,70) and (94,107) .. (146,106);}
+\newcommand{\MapLinks}{\MapPoint{25}{76}{西岗}\MapPoint{146}{106}{石台}\MapPoint{197}{65}{东岸}}
+\begin{document}\normalsize
+% These page breaks demonstrate distinct roles. Reflow a real translation.
+{\noindent\mdseries\fontsize{32bp}{38bp}\selectfont 从手绘图到区域图集\\[1bp]不同年代的地理记录\\[1bp]如何相互印证\par}
+\vspace{26bp}
+{\noindent\sffamily\bfseries\fontsize{9.25bp}{11.5bp}\selectfont
+示例作者甲\textsuperscript{1,2}\par}
+\vspace{4bp}\hrule height .35bp\vspace{4bp}
+\noindent\begin{minipage}[t][466bp][t]{388bp}\vspace{0pt}
+{\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont 摘要\par}\vspace{17bp}
+\hrule height .35bp\vspace{5bp}
+{\fontsize{11.5bp}{16bp}\selectfont\setlength{\parindent}{0pt}%
+一条小路在两张地图上的位置略有差异，可能是路线发生了变化，也可能是绘图者对同一段弯道取舍不同。理解这种差异，首先要弄清每张图是如何绘成的。沿途手绘的草图、依据草图整理的区域图和后来收入图集的缩印本，常常记录同一次行程。三幅图都标出的地名，可能只出自一份笔记。本文以虚构的河湾为例，介绍如何借助图边的题记、道路转折处的地标和笔记中记录的行进方向，判断几份记录之间的关系。我们先讨论底图选取对路线比较的影响，再比较几种绘图方式如何呈现沿途的地点及其相对位置。对于只在一份材料中出现的支路，还需要结合另一份记录的范围，判断绘图者是否有机会经过那里。最后，本文讨论怎样在一张区域图中同时呈现不同来源的路线、仍有歧义的地名和无法确定的路段，使读者既能看清各条记录之间的联系，也能追溯每项判断的依据。本文的地名、路线和书目均为演示所用的虚构材料。\par}
+\vfill\hrule height .35bp\vspace{4bp}
+{\noindent\sffamily\fontsize{7.5bp}{10bp}\selectfont
+\textsuperscript{1}示例单位甲，地图整理室，示例城市。%
+\textsuperscript{2}示例单位乙，资料研究室，示例城市。\\
+通信作者和电子邮箱按原稿填写。\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{.35bp}\vspace{0pt}\rule{.35bp}{466bp}\end{minipage}\hfill
+\begin{minipage}[t]{122bp}\vspace{0pt}
+\noindent\sffamily\fontsize{8.5bp}{11.5bp}\selectfont\setlength{\parindent}{0pt}
+{\bfseries\fontsize{10bp}{12bp}\selectfont 章节目录\par}\vspace{17bp}
+\hrule height .35bp\vspace{5bp}
+\ReviewEntry{review:intro}{引言}
+\ReviewEntry{review:records}{确定记录的来源}
+\ReviewEntry{review:scales}{比例尺与观察范围}
+\ReviewEntry{review:reading}{沿河湾比对路线}
+\ReviewEntry{review:limits}{图面差异的解释}
+\ReviewEntry{review:end}{结论与展望}
+\end{minipage}\par
+
+\clearpage
+\begin{ReviewColumns}
+\hypertarget{review:intro}{}\section*{引言}
+从西岗到石台有几条路？一位沿河岸行走的记录者把路画在坡脚，另一位制图者却把路画在了坡面上。后来整理的图集沿用了第二种画法。在这个虚构的例子中，三幅图呈现了两条线。要弄清它们代表几条路，需要先追溯每条线的来源\ReviewCite{1}。
+
+\hypertarget{review:records}{}\section*{确定记录的来源}
+行程笔记中既会写到途中见到的地点，也可能记下同行者指认的远处地标。同一页上的两个地名，未必代表记录者先后抵达的两个地方。整理时，可将沿途所见和从远处辨认的地点分别标出，保留记录者叙述的先后顺序。
+
+\subsection*{辨认底图}
+一幅缩印图有时仍可辨认出原图的细节。假如两张图都在同一处把地名写在河对岸，还保留了相似的边注，便值得查阅题记，了解绘图者是否使用过共同的底图。图中其他地方若也有类似特征，两图之间的关系就更容易判断\ReviewCite{2}。
+
+\subsection*{区分绘制时间和观察时间}
+整理者可以在多年以后重绘一页旧稿。图面注明的绘制时间有助于判断版本先后，旧稿中的行程日期则说明路线是何时观察到的。保留两种日期，能使读者辨别后加的说明和原有记录。
+
+\hypertarget{review:scales}{}\section*{比例尺与观察范围}
+缩小地图时，相邻的弯道容易合并。为了让路线清晰可辨，绘图者还可能将道路符号稍稍移离岸线。这两种处理都会改变图面距离。若原图没有可核实的比例尺，就只能在共同地标之间比较经过的先后和大致方向\ReviewCite{3}。
+
+\subsection*{保留观察范围}
+路线草图通常只覆盖沿路可见的区域。一条通往东岸的支路可能位于草图边界之外。汇编图即使画出了这条支路，也无法仅凭这一差异判断它出现于哪一年。
+
+\subsection*{比较同一段路}
+两幅图的覆盖范围如果只有一部分重叠，可以先挑出重叠区内最容易辨认的两处地点，再分别查看每一张图如何把这两处地点连接起来。若其中一幅图恰好在两地之间分幅，还要留意相邻图幅边缘的接图标记。
+
+例如，图上有一条线从西岗出发，在纸边突然结束。倘若下一幅图中有相应的线从纸边延续到石台，我们就可以核对两图的标注方向和接缝附近的地物。假如相邻图幅已经遗失，能确定的便只有西岗到纸边这一段。至于路线在图外如何延续，则应另作记录。
+
+\columnbreak
+{\noindent\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont 术语表\par}
+\vspace{12bp}
+\noindent\begin{minipage}[t]{\dimexpr.5\linewidth-6bp\relax}\vspace{0pt}
+\ReviewTerm{底图}{用于定位其他内容的地图。重绘路线时可保留其中有助于辨认位置的地物。}
+\ReviewTerm{地标}{能在多份记录中辨认的地点或地物。名称和位置都需要核对。}
+\ReviewTerm{图幅}{一张地图所覆盖的范围。图边以外的地点可能留在另一张图上。}
+\end{minipage}\hfill
+\begin{minipage}[t]{\dimexpr.5\linewidth-6bp\relax}\vspace{0pt}
+\ReviewTerm{行程笔记}{按行进顺序写下的见闻。记录可同时包括亲历和转述的内容。}
+\ReviewTerm{缩印本}{按较小尺寸复制的版本。细小的标记可能因缩印而难以辨认。}
+\ReviewTerm{示意线}{用来说明方向与连接关系的线。图上长度不一定对应实际里程。}
+\end{minipage}\par
+\vspace{4bp}\hrule height .35bp\vspace{5bp}
+\hypertarget{review:reading}{}\section*{沿河湾比对路线}
+\hyperlink{review:map}{图1}给出了两种画法。两条线从西岗出发，抵达同一处石台。若以河流为参照，实线在靠近石台前向北绕行，虚线则始终更靠近河湾。要判断这段差异是否来自绕行，可以回到记载沿途所见的段落，查看途中是否提到坡顶或渡口。
+
+\subsection*{先核对两端}
+一份记录使用“石台”作为地名，另一份记录可能用它描述歇脚的地方。若两者均提到从那里可以看到东岸的坡地，还可以进一步核对视线方向、河道走向以及附近小路的分岔位置。
+
+\subsection*{再核对中段}
+两个端点一旦确定，就可以把路线放在同一张底图上。此时仍要保留各自的画法。若直接沿两线的中间另画一条路，会出现一条在两份材料中都找不到的路线\ReviewCite{4}。
+
+\subsection*{保留待查的位置}
+整理者可将有待确认的区域圈出，并注明需要查找哪一段行程笔记。读者沿图中的标记即可回到相应路段，检查现有材料支持哪些判断。
+
+\subsection*{记录图上的修改}
+一幅草图上若同时留下深浅两条笔迹，首先要辨明这两条线是否都代表道路。有时一条较浅的线只是打底的铅笔稿，绘图者在上墨时略微移开了线条。纸页背面的文字也可能透过来，形成看似连续的一段痕迹。
+
+比较这类材料时，可以将草图与同册其他页的画法对照。如果绘图者一贯用双线表示道路，在中途改用单线，还要看看笔记中是否提到这一段路面变窄。图例和文字记录都没有相应说明时，保留两条线各自的位置最便于后续辨认。
+\end{ReviewColumns}
+
+\clearpage
+\hypertarget{review:map}{}\noindent
+\begin{tikzpicture}[x=1bp,y=1bp,font=\sffamily\fontsize{8.4bp}{10bp}\selectfont]
+\path[use as bounding box] (0,0) rectangle (520,625);
+\begin{scope}[shift={(0,462)}]
+\PanelTitle{156}{a}{两份草图中的路线}
+\begin{scope}[shift={(1,0)}]\MapBase\RouteA\MapLinks
+\node[anchor=west,fill=white,text=MapRed] at (8,16){草图甲};\end{scope}
+\begin{scope}[shift={(276,0)}]\MapBase\RouteB\MapLinks
+\node[anchor=west,fill=white,text=MapInk] at (8,16){草图乙};\end{scope}
+\end{scope}
+\begin{scope}[shift={(0,211)}]
+\PanelTitle{227}{b}{在共同地标之间叠合两份记录}
+\begin{scope}[shift={(1,0)},xscale=1.48,yscale=1.48]
+\MapBase\RouteA\RouteB\MapLinks
+\draw[MapRed,line width=.8bp] (92,99) circle (21);
+\end{scope}
+\draw[MapRed!70,line width=.7bp] (151,174) -- (162,190) -- (344,190) -- (361,180) -- (378,180);
+\node[anchor=west,text=MapRed] at (378,180) {\textbf{两线分开的位置}};
+\node[anchor=north west,text width=125bp,align=left] at (378,168)
+  {两张草图都画出从西岗到石台的路线。中段相对于河岸的位置有所不同。};
+\draw[MapRed,line width=1.8bp] (382,102)--(413,102);
+\node[anchor=west] at (420,102) {草图甲};
+\draw[MapInk,line width=1.7bp,dash pattern=on 5bp off 3bp] (382,83)--(413,83);
+\node[anchor=west] at (420,83) {草图乙};
+\filldraw[fill=MapInk,draw=white,line width=1bp] (397,64) circle (3.5bp);
+\node[anchor=west] at (420,64) {共同地标};
+\fill[MapWater] (382,40) rectangle (413,49);
+\node[anchor=west] at (420,44) {河道};
+\fill[MapGreen!54] (382,20) rectangle (413,29);
+\node[anchor=west] at (420,24) {坡地};
+\end{scope}
+\begin{scope}[shift={(0,3)}]
+\PanelTitle{182}{c}{可以核对的三类记录}
+\foreach \u/\v/\w/\desc in {1/起点/西岗/笔记记载从西岗出发，两份草图都在这里标出路线的起点。,181/中段/坡脚附近/两条线在此分开。笔记仅记载经过坡脚，尚难确定道路的转弯位置。,361/终点/石台/两份草图的路线在这里相接。从石台向东可以望见对岸。}{
+\begin{scope}[shift={(\u,0)}]
+\draw[MapInk!60,line width=.4bp] (0,158)--(157,158);
+\node[anchor=west,text=MapInk] at (0,145){\textbf{\v}\quad\w};
+\fill[MapLand] (0,70) rectangle (157,131);
+\node[anchor=north west,align=left,text width=148bp] at (0,59){\desc};
+\end{scope}}
+\draw[MapRed,line width=1.8bp] (25,99).. controls (80,100) and (80,122)..(144,120);
+\draw[MapInk,line width=1.7bp,dash pattern=on 5bp off 3bp] (25,99).. controls (75,93) and (95,111)..(144,108);
+\filldraw[fill=MapInk,draw=white] (25,99) circle (3.5bp);
+\draw[MapRed,line width=1.8bp] (191,108).. controls (230,111) and (263,124)..(327,118);
+\draw[MapInk,line width=1.7bp,dash pattern=on 5bp off 3bp] (191,88).. controls (247,91) and (262,101)..(327,98);
+\draw[MapRed,line width=.8bp] (260,106) circle (20);
+\draw[MapRed,line width=1.8bp] (372,121).. controls (411,123) and (478,113)..(494,100);
+\draw[MapInk,line width=1.7bp,dash pattern=on 5bp off 3bp] (372,84).. controls (449,94) and (462,100)..(494,100);
+\filldraw[fill=MapInk,draw=white] (494,100) circle (3.5bp);
+\end{scope}
+\end{tikzpicture}\par
+
+\clearpage
+\begin{multicols}{2}\ReviewCaptionFont
+\noindent\textbf{\hyperlink{review:map}{图1}｜利用地标核对路线的两种画法。}
+\textbf{a}，左、右两幅图分别表示草图甲和乙。两图使用同一幅虚构底图，以便读者直接比较路线的不同画法。西岗和石台是两份材料共同标出的路线端点，东岸是用于辨认方向的地标。
+\textbf{b}，将两条路线叠合到同一幅底图。红色实线表示甲图路线，深色虚线表示乙图路线。圆点标出地标，浅蓝色表示河道，浅绿色表示坡地。红圈标出两线分开的一段，指引线连接该区域与右侧说明。
+\textbf{c}，从左至右依次展示起点、中段和终点的局部关系。各段单独放大，省去与比较无关的底图要素。两条线在起点和终点相接，中段有所不同。图中的路线、河流、地名及笔记说明均属虚构，线宽和图上距离不表示道路宽度或实际里程。完整图见上一页。
+\end{multicols}
+\vspace{4bp}\hrule height .35bp\vspace{5bp}
+\begin{ReviewColumns}
+\hypertarget{review:limits}{}\section*{图面差异的解释}
+图中两条线最明显的差异出现在西岗与石台之间。沿坡脚走和登坡绕行都可以到达石台。若要判断绘图者是否真的走过两条不同的路，需要能独立说明中段位置的记录。
+
+\subsection*{来自文字的线索}
+假设甲图附有一份笔记，记载行人走到坡顶后才第一次望见河湾，而乙图的附注记载沿途一直可以望见水面。两段叙述有助于比较视野，却仍需知道记录者当时朝哪个方向走、是否曾经停下或折返，才能据此推断路线。
+
+\subsection*{缺少记录时}
+如果笔记只有地名和到达次序，就可以确认两条线的端点相符，并注明图上中段的具体差异。今后若发现画有小桥或岔道的旧图，可以再用这些地点检验现有解释。保留原来的两条线使这种复核成为可能。
+
+\subsection*{怎样标出不同的解释}
+将两条路线放在一起时，可以用不同的线型标示出处。图例须写明实线和虚线各指哪一份材料。若再用虚线表示推测的道路，就容易混淆来源和可信程度。图1保留每条路线原有的线型，另用圆圈标出值得复查的部位。
+
+图中的西岗和石台也有不同的用途。前者是出发地，后者是行程的终点。若一份笔记沿相反方向叙述，从石台走到西岗，那么两份笔记中的“左侧”可能分别指向两岸。把“左侧”连同行进方向一起记录，才有可能辨别两人看到的地物是否相同。
+
+\subsection*{把材料留给下一次查阅}
+在图集的每条记录旁保留所属图册、图幅位置和对应的笔记页，读者就能沿同一路径找回原来的文字和线条。若一段路跨越两幅图，索引中还要列出相邻图幅。这样，后续整理者即使修改了路线的判断，也能分辨哪些内容来自旧稿，哪些是后来补入的说明。
+
+\hypertarget{review:end}{}\section*{结论与展望}
+同一段路在几幅地图上的画法可以不同。逐一核对共同地标、观察范围和底图来源，有助于分辨哪些位置已有记录相互印证，哪些地方仍存在几种可能的解释。将来补入新材料时，应同时注明新的来源以及它改变了哪一处判断。
+
+\subsection*{出版日期}
+本中性示例的在线日期和正式卷期均为占位。正式译稿按实际文件所载信息填写。
+
+\section*{参考文献}
+\ReviewRef{1}{Example Author A. Comparing two route sketches. \textit{Sample Atlas Notes} \textbf{X}, xx--xx (20XX).}{}
+\ReviewRef{2}{Example Author B. How map editions share a base layer. \textit{Sample Archive Review} \textbf{Y}, xx--xx (20XX).}{这篇示例文献讨论怎样通过题记和相同的标注辨认底图来源。}
+\ReviewRef{3}{Example Author C. Scale and the representation of bends. \textit{Sample Field Notes} \textbf{Z}, xx--xx (20XX).}{}
+\ReviewRef{4}{Example Author D. Keeping alternative routes visible. \textit{Sample Atlas Notes} \textbf{X}, xx--xx (20XX).}{这篇示例文献介绍保留不同路线画法的理由。}
+
+\section*{致谢}
+本段为致谢及资助占位。正式译稿逐项对应原稿所列致谢对象、资助项目和编号。
+
+\section*{利益冲突}
+此处保留原稿的利益关系声明，分别注明涉及的人员和机构。本示例无真实作者或机构。
+
+\section*{补充信息}
+\textbf{同行评议。}按来源保留评审致谢和评议信息。\par
+\textbf{出版说明。}按来源保留出版商声明、许可条件、版权归属及其适用范围。
+
+\vspace{8bp}\hrule height .35bp\vspace{4bp}
+\subsection*{相关链接}
+\noindent\textbf{图示索引}\quad\hyperlink{review:map}{河湾路线原图（示例）}\par
+\noindent\textbf{文字索引}\quad\hyperlink{review:records}{记录来源（示例）}\par
+\noindent 正式译稿逐项保留来源所列资源名称、网址和归档状态。此处仅演示链接的排布。\par
+\vspace{5bp}
+\noindent 仅供学术交流、出版物版权归原作者及出版商所有。
+
+\section*{原文信息}
+\noindent 示例作者甲。Comparing Route Sketches in an Imaginary Atlas. \textit{\JournalName}. 年份、卷期、原刊页码、在线发表日期及 DOI 均为占位。\par
+\noindent 全文为独立制作的中性排版示例。虚构英文题名和书目仅供展示，不对应实际出版物。
+\end{ReviewColumns}
+\end{document}
